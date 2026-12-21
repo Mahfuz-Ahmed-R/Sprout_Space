@@ -8,16 +8,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Zones",
+        "value": "USDA 4–9, Northern Hemisphere"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Key date",
+        "value": "Your average last frost"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Indoor light",
+        "value": "14–16 hrs, 2–4 in above leaves"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based, no harvest guarantee"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -29,19 +33,69 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Start from your last frost date, not the calendar month",
         "paragraphs": [
-          "Month-by-month indoor seed-starting windows for USDA Zones 4–9 based on average last frost dates. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "A seed calendar only works when it is anchored to one local number: your average last frost date. In Zone 6–7 that is often mid to late April, in Zone 4–5 it can be late May, and in Zone 8–9 it may be February or March — but two gardens in the same zone can differ by three weeks if one sits in a frost pocket or against a warm south wall. Look up your town, write the date down, and count backwards in weeks for every crop.",
+          "This guide is written for the Northern Hemisphere. Southern Hemisphere readers should shift every window by roughly six months and re-check against their own frost dates; copying January dates directly will put seedlings outside in the wrong season."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Zone 4–5: last frost often mid–late May; tomatoes/peppers indoors late March–early April.",
+          "Zone 6–7: last frost often mid–late April; tomatoes/peppers indoors early–mid March.",
+          "Zone 8–9: last frost often February–March; tomatoes/peppers indoors January–early February.",
+          "Always check a 10-day forecast before planting out — an average date is not a promise."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "What to sow indoors, and how many weeks before last frost",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Slow, warmth-loving crops earn the indoor start. Peppers and eggplants need 8–10 weeks before last frost because they germinate slowly at 75–85°F (24–29°C). Tomatoes need 6–8 weeks; starting earlier gives leggy plants that outgrow a windowsill. Basil wants 6 weeks and warm soil, while cucumbers, squash and beans grow so fast that 3–4 weeks indoors — or direct sowing after frost — usually beats an early start.",
+          "Cool-season crops play by opposite rules. Peas, spinach, lettuce and kale tolerate light frost and can go outside 2–4 weeks before last frost in many zones. Starting them indoors for long stretches wastes light space that peppers need more."
+        ],
+        "bullets": [
+          "Peppers/eggplant: 8–10 weeks before last frost, heat mat helpful.",
+          "Tomatoes: 6–8 weeks; pot up once into 3–4 inch pots.",
+          "Basil: 6 weeks; keep above 60°F (16°C) at night.",
+          "Cucumbers/squash/beans: 3–4 weeks max, or direct sow in warm soil.",
+          "Peas/spinach/kale: direct sow 2–4 weeks before last frost where soil can be worked."
+        ]
+      },
+      {
+        "heading": "Light, temperature and the leggy-seedling fix",
+        "paragraphs": [
+          "A bright windowsill is rarely enough in late winter. Seedlings need 14–16 hours of strong light with the lamp 2–4 inches above the leaves, raised as they grow. A basic 2-ft LED shop light is an example budget setup at roughly $20–35; a sunny south window plus turning trays a quarter-turn daily is the free option, with stockier results from the lamp.",
+          "Temperature is the second lever. Most seeds germinate fastest at 70–80°F (21–27°C), then grow stockier a little cooler, around 60–70°F (16–21°C). A small fan on low for a few hours a day, or brushing fingertips lightly over the tops, encourages thicker stems. Leggy, pale, leaning seedlings are almost always a light problem, not a fertilizer problem."
+        ],
+        "bullets": [
+          "Lamp distance: 2–4 inches above leaf tops, 14–16 hours/day.",
+          "Germination warmth: 70–80°F for most vegetables; peppers prefer the warm end.",
+          "After sprouting: cooler air (60–70°F) plus gentle airflow = stockier stems.",
+          "Water from below or with a fine mist until true leaves appear; keep mix damp, not soggy."
+        ]
+      },
+      {
+        "heading": "Potting up, feeding and spacing on the shelf",
+        "paragraphs": [
+          "Sow in cell trays or 2-inch cells, then pot tomatoes and peppers up into 3–4 inch pots when the first true leaves open, burying tomato stems up to the leaves so they root along the stem. Seed-starting mix has almost no food in it, so once true leaves appear, feed at quarter to half strength with a balanced liquid fertilizer once a week.",
+          "Crowding is a silent killer on a small shelf. Leave a finger-width of air between pots, thin to one seedling per cell with scissors (snip, do not pull, to avoid tearing the keeper's roots), and label every pot with crop and sowing date. An example starter budget — one tray with dome, a bag of seed mix, labels and 4–6 seed packets — often lands around $25–45 depending on retailer."
+        ],
+        "bullets": [
+          "Thin to 1 seedling per cell; snip extras at soil level.",
+          "Feed weekly at 1/4–1/2 strength after true leaves form.",
+          "Label crop + date on every pot; memory fails by week three.",
+          "Example costs are examples only — prices vary by shop and season."
+        ]
+      },
+      {
+        "heading": "Hardening off and common calendar mistakes",
+        "paragraphs": [
+          "Seedlings raised indoors sunburn and stall if they move straight outside. Harden off over 7–10 days: start with 1–2 hours of shade and shelter, add an hour or two daily, introduce morning sun, and bring them in if nights drop below 50°F (10°C) for warm crops. Plant out only after last frost for tomatoes, peppers, basil and cucumbers, ideally on a calm, overcast afternoon.",
+          "The classic mistakes are starting tomatoes in January 'to get ahead', forgetting that Zone 8 timing is useless in Zone 5, and sowing everything on one weekend. Stagger fast crops every 2–3 weeks instead, and keep a simple note of what you sowed when — next year's calendar gets smarter from your own dates. No calendar guarantees a harvest; weather, pests and variety choice all have a vote."
+        ],
+        "bullets": [
+          "Harden off 7–10 days; never skip it after indoor raising.",
+          "Warm crops out only after last frost and nights reliably above 50°F.",
+          "Succession-sow lettuce, beans and herbs every 2–3 weeks.",
+          "Keep sowing notes; adjust next year by your real frost dates."
         ]
       }
     ],
@@ -83,16 +137,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Seed Starting Calendar by Zone (Northern Hemisphere)?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "When should I start tomato seeds indoors in Zone 6?",
+        "a": "Count back 6–8 weeks from your average last frost. If that date is around April 20, sow in early to mid March, pot up once, and harden off for 7–10 days before planting out after frost."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I start seeds on a windowsill without a grow light?",
+        "a": "Yes, on the sunniest south-facing sill, turning trays daily — but expect leaner seedlings. A lamp 2–4 inches above the leaves for 14–16 hours gives noticeably stockier plants."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What if I live in the Southern Hemisphere?",
+        "a": "Shift these Northern Hemisphere windows by about six months and anchor everything to your local last frost date instead of copying the months."
+      },
+      {
+        "q": "My seedlings are tall, pale and floppy. What went wrong?",
+        "a": "Almost always too little light or light too far away. Move the lamp to 2–4 inches above the tops, run it 14–16 hours, cool the air slightly, and add gentle airflow. Severely leggy tomatoes can be buried deeper at potting-up."
       }
     ],
     "relatedSlugs": [
@@ -110,16 +168,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Container",
+        "value": "1-gallon (3.8 L) milk jug"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Sowing window",
+        "value": "Dec–Feb, Zones 4–7 typical"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Soil depth",
+        "value": "3–4 inches of potting mix"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based, no harvest guarantee"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -131,19 +193,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Why winter sowing works in a milk jug",
         "paragraphs": [
-          "Turn recycled 1-gallon milk jugs into mini outdoor greenhouses for hardy greens and flowers. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Winter sowing lets hardy seeds germinate outdoors on nature's schedule. The translucent jug acts like a mini greenhouse: it buffers wind and heavy rain, lets snow and rain in through the open cap hole, and warms slightly on sunny days. Seeds that need a cold, moist period (stratification) get it for free, and seedlings that sprout in the jug are already hardened to real weather.",
+          "It suits hardy perennials, cold-tolerant flowers and cool-season vegetables — kale, spinach, lettuce, peas, parsley, poppies, lupines, echinacea and many native plants. Tender crops like tomatoes, peppers and basil do not belong in January jugs in cold zones; they rot or freeze. Check each seed packet for 'sow outdoors in fall/winter' or stratification notes."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Best for: hardy perennials, kale, spinach, lettuce, peas, parsley, poppies.",
+          "Not for: tomatoes, peppers, basil, cucumbers in cold climates.",
+          "Jugs live outside from day one — no grow light, no shelf space.",
+          "Northern Hemisphere timing; shift ~6 months for the Southern Hemisphere."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Build the jug: cut, drain, fill",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Rinse a 1-gallon (3.8 L) milk or water jug, then cut around the middle leaving a 1-inch hinge under the handle so the top flips open like a lid. Poke 6–10 drainage holes in the base with a screwdriver or drill, and throw the cap away — the open neck is the rain inlet and vent. Label the outside with a paint pen or pencil on tape; marker fades by spring.",
+          "Fill the bottom half with 3–4 inches of pre-moistened potting mix — damp like a wrung-out sponge, not dripping. A standard potting mix with perlite works; garden soil compacts and can carry weed seeds and disease into the jug. One example budget: jugs are free, and a large bag of mix (roughly $12–20 as an example price) fills many jugs."
+        ],
+        "bullets": [
+          "Cut at mid-height, keep a hinge; discard the cap.",
+          "Drainage: 6–10 holes in the base, plus a few low on the sides.",
+          "Mix depth 3–4 inches, pre-moistened before sowing.",
+          "Label crop + sowing date on the jug body, not only the lid."
+        ]
+      },
+      {
+        "heading": "Sow, tape and set them outside",
+        "paragraphs": [
+          "Sprinkle seeds on the surface at roughly packet spacing — a jug holds far more seedlings than a garden row needs, so sow thinly: for example 10–20 kale seeds or a light pinch of lettuce. Cover with the depth of mix the packet states (many small seeds need only a dusting or light to germinate), mist gently, flip the top closed and tape the seam with duct or packing tape.",
+          "Set jugs outside where rain and snow can reach them, ideally in bright light with some shelter from tipping winds — against a fence or in a crate works. In Zones 4–6, December to February sowing is typical; Zone 7–8 gardeners often sow in January–February and watch for early warm spells that trigger sprouting before a hard freeze."
+        ],
+        "bullets": [
+          "Sow thinly — overcrowded jugs mean weak, tangled seedlings.",
+          "Tape the seam; leave the cap off for rain and ventilation.",
+          "Place in rain/snow reach, sheltered from tipping wind.",
+          "Check after dry spells: if the mix is dry an inch down, water through the neck."
+        ]
+      },
+      {
+        "heading": "Spring care: venting, watering and transplanting",
+        "paragraphs": [
+          "When seedlings sprout and daytime temperatures climb, jugs can overheat fast on a sunny March or April afternoon. Once seedlings have true leaves and days pass roughly 60°F (16°C), open the tops on warm days or cut bigger vents, closing again if a hard freeze threatens. Keep the mix evenly moist — a jug in full spring sun may need water every few days.",
+          "Transplant when seedlings have 2–4 true leaves and roots hold the mix together. Tip the whole block out, tease apart clumps gently (the 'hunk of seedlings' method — planting small clumps — works well for lettuce and flowers), and set them at packet spacing: for example kale 12–18 inches apart, lettuce 6–8 inches. Water in well and shade transplants for 2–3 days if the weather is hot."
+        ],
+        "bullets": [
+          "Vent or open tops on warm spring days; jugs overheat quickly.",
+          "Transplant at 2–4 true leaves; plant clumps for small-seeded crops.",
+          "Spacing examples: kale 12–18 in, lettuce 6–8 in, peas 2–3 in along a support.",
+          "Water transplants in; expect some losses — no method guarantees every seedling."
+        ]
+      },
+      {
+        "heading": "Mistakes that sink winter sowing",
+        "paragraphs": [
+          "The failures are predictable: caps left on (jugs dry out and overheat), no drainage holes (seed soup after snowmelt), jugs parked under a porch roof where rain never reaches, and labels written in fading marker. Sowing tender crops too early is the other classic — a January tomato in Zone 5 is compost, not a head start.",
+          "Also resist bringing jugs indoors during a cold snap once seeds have sprouted; the temperature swing does more harm than steady cold for hardy seedlings. If a late freeze threatens tender new growth, drape a sheet or frost cloth over the jugs overnight instead."
+        ],
+        "bullets": [
+          "Cap off, drainage in, rain access — the three non-negotiables.",
+          "Use paint pen or pencil labels; re-check them in February.",
+          "Match crops to hardiness; save tender crops for indoor starting.",
+          "Frost cloth over jugs beats moving them indoors."
         ]
       }
     ],
@@ -185,16 +296,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Winter Sowing in Milk Jugs?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "When do I put winter-sown jugs outside?",
+        "a": "Right after sowing. In Zones 4–6 that is usually December to February; in Zone 7–8, January to February. They stay outside through snow and rain with the cap off."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I winter sow tomatoes in milk jugs?",
+        "a": "In cold zones, no — tomato seed rots or seedlings freeze. Start tomatoes indoors 6–8 weeks before last frost instead, and use jugs for hardy crops like kale, lettuce, peas and perennials."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How often do I water the jugs?",
+        "a": "Rain and snow do most of it. Check during dry spells: if the mix is dry about an inch down, water through the neck until it drains. In warm spring weather, check every few days."
+      },
+      {
+        "q": "Nothing sprouted. What happened?",
+        "a": "Common causes: seeds buried too deep, mix dried out under a porch roof, cap left on, or a crop that needed warmer soil. Give hardy perennials until late spring — some germinate slowly and unevenly."
       }
     ],
     "relatedSlugs": [
@@ -212,16 +327,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Example space",
+        "value": "4 × 8 ft balcony"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Big pots",
+        "value": "5-gallon grow bags"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Sun target",
+        "value": "6–8 hrs for fruiting crops"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based layout example"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -233,19 +352,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Map sun, wind and weight before buying anything",
         "paragraphs": [
-          "Arrange 5-gallon fabric grow bags, railing planters, and vertical trellises in a 4x8 ft balcony. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Spend one weekend observing before you spend money. Note where direct sun falls at 9am, noon and 4pm, and count total hours on the railing edge versus the wall. Most balconies have a bright strip and a shady strip; fruiting crops (tomatoes, peppers, cucumbers, beans) need the 6–8 hour zone, while lettuce, spinach, herbs and radishes produce in 3–5 hours.",
+          "Check two rules early: your lease or building policy on railing planters and watering runoff, and the balcony's weight comfort. Wet soil is heavy — a watered 5-gallon bag can weigh 25–35 lb (11–16 kg) as an example range — so spread big pots along the wall side near the building, not all on the outer edge, and use saucers so neighbours below stay dry."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Track sun at three times of day before placing pots.",
+          "Fruiting crops: 6–8 hrs direct sun. Greens/herbs: 3–5 hrs can work.",
+          "Wet 5-gallon bag example weight: roughly 25–35 lb — spread the load.",
+          "Saucers under every pot; check lease rules on railings and runoff."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "A worked 4 × 8 ft layout you can copy",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Picture a 4 × 8 ft (1.2 × 2.4 m) balcony with sun along the railing. Put three 5-gallon fabric grow bags in the sunniest row for one patio tomato, one pepper and one cucumber on a trellis. Along the wall, place two 3-gallon pots of herbs and a 24-inch railing or floor box of lettuce and radishes where afternoon shade keeps them from bolting.",
+          "Leave a clear walking strip of at least 18–24 inches so you can water and harvest without climbing. Vertical space is free real estate: a 4–5 ft trellis or teepee at the back of the cucumber bag, hanging pots for trailing herbs or strawberries if the lease allows, and a narrow shelf for seedlings. Keep the door swing zone empty — the best layout fails if the door cannot open."
+        ],
+        "bullets": [
+          "Sun row: 3 × 5-gallon bags (tomato, pepper, cucumber + trellis).",
+          "Wall row: herbs in 3-gallon pots; lettuce box in afternoon shade.",
+          "Keep an 18–24 inch access path and clear door swing.",
+          "Go vertical with a 4–5 ft trellis before adding more floor pots."
+        ]
+      },
+      {
+        "heading": "Pot sizes, soil mix and spacing that actually work",
+        "paragraphs": [
+          "Container size is the yield lever. Tomatoes and cucumbers want 5 gallons minimum (10 is kinder), peppers 3–5 gallons, bush beans 3 gallons for 2–3 plants, lettuce a wide box at least 6 inches deep. Fabric grow bags drain and air-prune roots well but dry faster than plastic; budget extra watering checks in July.",
+          "Fill with a quality potting mix, not garden soil: an example blend is roughly 70% potting mix, 20% compost, 10% perlite for drainage. One plant per 5-gallon bag for tomatoes and cucumbers is the spacing rule that prevents a jungle; herbs can share a wide pot if their water needs match (keep mint in its own pot — it invades). An example starter spend for bags, mix and seedlings often runs $60–120 depending on what you already own; treat that as an example, not a quote."
+        ],
+        "bullets": [
+          "Tomato/cucumber: 5 gal minimum, 1 plant per bag.",
+          "Pepper: 3–5 gal. Bush beans: 2–3 plants per 3 gal. Lettuce: 6+ inch deep box.",
+          "Example mix: ~70% potting mix, 20% compost, 10% perlite.",
+          "Mint always solo in its own pot."
+        ]
+      },
+      {
+        "heading": "Watering and feeding on a windy balcony",
+        "paragraphs": [
+          "Balconies dry out faster than ground beds — wind plus sun plus small soil volume. In summer, check big bags daily with the finger test 2 inches down; a 5-gallon tomato in full sun may drink 0.5–1 gallon (2–4 L) on a hot day as an example range. Water slowly at the base in the morning until a little drains, then empty saucers after 30 minutes so roots do not sit in water.",
+          "Feed because containers leak nutrients: half-strength balanced liquid feed every 2 weeks for fruiting crops, monthly for herbs and greens. Mulch the surface with 1 inch of straw or shredded leaves to slow evaporation. If you travel, a simple drip line on a timer or self-watering pots beat hoping a neighbour remembers."
+        ],
+        "bullets": [
+          "Finger test 2 inches down; water in the morning at the base.",
+          "Hot-day example: a 5-gallon tomato may need 0.5–1 gallon.",
+          "Feed fruiting crops half-strength every 2 weeks.",
+          "1 inch of mulch cuts evaporation and soil splash."
+        ]
+      },
+      {
+        "heading": "Season rhythm and layout mistakes",
+        "paragraphs": [
+          "Plant in waves. Cool crops (lettuce, radish, peas, spinach) go out 2–4 weeks before last frost; warm crops (tomato, pepper, cucumber, basil, beans) wait until after last frost with nights above 50°F (10°C). In Northern Hemisphere Zone 6–7 that usually means greens in late March–April and warm crops in mid-May; shift by your zone and forecast. Succession-sow lettuce and radishes every 2–3 weeks in the shady box.",
+          "Classic layout mistakes: ten small pots instead of four big ones, tall crops shading short ones (put trellises on the north/back side where possible), no trellis until the cucumber has already flopped, and ignoring wind — stake tomatoes at planting and group pots so they shelter each other. Start with the 5–6 pots above, learn your microclimate for a season, then expand."
+        ],
+        "bullets": [
+          "Greens 2–4 weeks before last frost; warm crops after, nights >50°F.",
+          "Tall/trellised crops at the back so they do not shade greens.",
+          "Stake and trellis at planting time, not after flopping.",
+          "Fewer, bigger pots beat many small pots for water stability."
         ]
       }
     ],
@@ -287,16 +455,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Apartment Balcony Vegetable Garden Layout?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How many vegetable plants fit on a small balcony?",
+        "a": "On a 4 × 8 ft example balcony: three 5-gallon fruiting plants, two herb pots and one salad box is a productive, manageable start. More pots usually means more watering stress, not more food."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "My balcony only gets 4 hours of sun. What can I grow?",
+        "a": "Leafy greens, spinach, kale, radishes, peas, mint, parsley and chives are realistic at 3–5 hours. Tomatoes, peppers and cucumbers will stretch and underperform below about 6 hours."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Are fabric grow bags better than plastic pots?",
+        "a": "Grow bags drain well and prevent root circling, but dry out faster and are harder to move when wet. Plastic holds moisture longer. Either works if the size is right and drainage is free."
+      },
+      {
+        "q": "How do I stop water dripping on neighbours below?",
+        "a": "Use saucers or trays under every pot, water slowly in the morning, and empty saucers after about 30 minutes. Check your lease rules on balcony watering."
       }
     ],
     "relatedSlugs": [
@@ -314,16 +486,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Pot size",
+        "value": "6–8 inch pots with drainage"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Light",
+        "value": "6+ hrs sun or 14–16 hr lamp"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Water",
+        "value": "Top inch dry = water"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based, no guarantee"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -335,19 +511,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Pick herbs that forgive a windowsill",
         "paragraphs": [
-          "Grow basil, mint, chives, and parsley in 6-inch drainage pots with simple watering rules. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Basil, chives, parsley, cilantro, mint and thyme are the reliable windowsill set, but they do not all want the same life. Basil is a heat lover that sulks below 60°F (16°C) and needs the sunniest spot; parsley and cilantro prefer cooler air and tolerate partial shade; mint will happily take over any shared pot, so it always gets its own container.",
+          "Buy started plants for slow herbs like rosemary and thyme, and sow fast ones (basil, cilantro, parsley) from seed. Parsley is famously slow to germinate — 14–28 days is normal — so do not throw the pot away at day ten. An example starter set of four 6-inch pots, mix and two seed packets plus two starter plants often costs roughly $25–50 as an example range."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Sunniest spot: basil, thyme, rosemary.",
+          "Cooler/partial shade OK: parsley, cilantro, chives, mint.",
+          "Mint always solo; it invades shared pots by runner.",
+          "Parsley germination: 14–28 days is normal, be patient."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Pots, mix and drainage on a sill",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Use 6–8 inch pots with drainage holes, each on a saucer or a shared tray to protect the sill. Terracotta breathes and dries faster (good for rosemary and thyme, more watering for basil); plastic or glazed ceramic holds moisture longer. A standard potting mix with perlite is right; heavy garden soil compacts and suffocates roots indoors.",
+          "Fill pots to about 1 inch below the rim, water to settle, then sow or transplant. Basil spacing is one plant per 6-inch pot for bushy growth, chives can be a clump, and cilantro does best sown thickly in a wide pot because individual plants are short-lived. Label pots — herb seedlings all look alike in week one."
+        ],
+        "bullets": [
+          "6–8 inch pots, drainage holes, saucers under everything.",
+          "Terracotta = dries fast; plastic/glazed = holds moisture.",
+          "Basil: 1 plant per 6-inch pot. Cilantro: sow thickly, harvest young.",
+          "Potting mix only — no garden soil indoors."
+        ]
+      },
+      {
+        "heading": "Light: the make-or-break detail",
+        "paragraphs": [
+          "Herbs need more light than most houseplants: 6+ hours of direct sun on a south-facing sill (Northern Hemisphere) is the baseline, and basil and rosemary want every bit of it. Pale, stretched stems leaning hard toward the glass mean light is short. Turn pots a quarter-turn every 2–3 days so growth stays even.",
+          "A small LED grow light 4–6 inches above the leaves for 14–16 hours transforms winter results and is an example $20–40 purchase for a basic bar or bulb setup. Keep leaves off cold window glass in winter — a basil leaf touching frosty glass can blacken overnight even when the room feels warm."
+        ],
+        "bullets": [
+          "Target 6+ hrs direct sun, or lamp 14–16 hrs at 4–6 inches above leaves.",
+          "Rotate pots a quarter-turn every 2–3 days.",
+          "Keep foliage off cold glass in winter, especially basil.",
+          "Stretching + pale = light problem first, fertilizer second."
+        ]
+      },
+      {
+        "heading": "Watering and feeding without drowning them",
+        "paragraphs": [
+          "Water when the top inch of mix feels dry, then water thoroughly until it drains, and empty the saucer after 15–30 minutes. Basil and mint like evenly moist mix; rosemary and thyme prefer to dry more between waterings and rot in soggy pots. In a heated winter room, check every 2–3 days; in summer sun, basil may need water daily.",
+          "Feed lightly: half-strength balanced liquid fertilizer once a month is plenty for herbs you eat — heavy feeding gives lush, weak-flavoured growth. Pinch basil tips above a leaf pair weekly once it has 3–4 sets of leaves; that one habit turns a leggy stalk into a bushy plant and delays flowering, which turns leaves bitter."
+        ],
+        "bullets": [
+          "Top inch dry → water deeply, drain, empty saucer.",
+          "Basil/mint: evenly moist. Rosemary/thyme: drier between waterings.",
+          "Feed half-strength monthly; more is not better for flavour.",
+          "Pinch basil weekly above a leaf pair to keep it bushy."
+        ]
+      },
+      {
+        "heading": "Harvest, succession and honest expectations",
+        "paragraphs": [
+          "Harvest little and often: snip chives 2 inches above the base, pick parsley outer stems first, and take basil from the top down. Cilantro bolts (flowers and turns bitter) in warm rooms, so sow a fresh pinch of seed every 3–4 weeks and treat it as a short-season crop. Flowering basil can be pinched back, but late-season plants often decline anyway — start a fresh pot rather than fighting it.",
+          "Set honest expectations: a windowsill gives handfuls of fresh flavour, not supermarket bunches every day, and winter growth is slow even with a lamp. That is still a win — fresh basil in January from a 6-inch pot is the whole point. No setup guarantees a harvest; light, temperature and variety decide."
+        ],
+        "bullets": [
+          "Harvest outer parsley stems; cut chives 2 inches above base.",
+          "Re-sow cilantro every 3–4 weeks; it bolts in warmth.",
+          "Replace tired basil with a fresh pot instead of forcing it.",
+          "Expect flavour handfuls, slower in winter — that is normal."
         ]
       }
     ],
@@ -389,16 +614,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Indoor Herb Garden on a Sunny Windowsill?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Why is my basil turning black and dropping leaves?",
+        "a": "Usually cold (below about 50–60°F, including touching cold window glass), soggy roots, or both. Move it to the warmest sunny spot, check drainage, and water only when the top inch is dry."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can herbs grow on a north-facing windowsill?",
+        "a": "Mint, parsley and chives may manage slowly, but basil and rosemary will stretch and weaken. A small LED lamp 4–6 inches above the leaves for 14–16 hours makes a north sill workable."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How often should I water windowsill herbs?",
+        "a": "Check every 2–3 days and water when the top inch is dry. Basil in summer sun may need daily water; rosemary and thyme prefer a drier cycle. Always empty saucers after draining."
+      },
+      {
+        "q": "Should I grow herbs from seed or buy plants?",
+        "a": "Sow basil, cilantro and parsley from seed (parsley is slow, 14–28 days to sprout). Buy rosemary, thyme and mint as starter plants to save months."
       }
     ],
     "relatedSlugs": [
@@ -416,16 +645,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Pot size",
+        "value": "5 gal minimum, 10 gal kinder"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Sun",
+        "value": "6–8+ hrs direct"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Plant out",
+        "value": "After last frost, nights >50°F"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based, no harvest guarantee"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -437,19 +670,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Choose the right tomato type for a pot",
         "paragraphs": [
-          "Choose determinate patio varieties, 5-gallon+ pots, and consistent watering schedules. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Determinate ('bush') and patio varieties are bred to stop at a manageable height — often 2–4 ft — and ripen much of their crop in a flush, which suits a 5-gallon pot and a short support. Indeterminate varieties keep growing to 6–10 ft and can thrive in 10-gallon pots with a tall cage, but on a small balcony they become a weekly tying-and-pruning job.",
+          "Cherry and grape types are the most forgiving for beginners: they ripen fast, tolerate small mistakes, and give steady handfuls. Large beefsteak types in small pots are the hardest combination — big fruit, big plant, big water swings, and blossom end rot risk. Pick the variety for the pot you actually have, not the photo on the packet."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Determinate/patio: 2–4 ft, best for 5-gallon pots.",
+          "Indeterminate: 6–10 ft, needs 10 gallons and a tall cage.",
+          "Cherry types: fastest, most forgiving for beginners.",
+          "Avoid beefsteak types in small pots."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Pot, mix and planting depth",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Five gallons is the floor, ten is kinder: more soil means steadier moisture, which is the single biggest factor in container tomato success. Fabric grow bags, plastic pots and buckets all work if drainage is free; drill extra holes in buckets. A 5-gallon pot of wet mix weighs roughly 25–35 lb as an example, so place it where it will live before filling.",
+          "Use potting mix enriched with compost — an example blend is 70% potting mix, 20% compost, 10% perlite — and plant the seedling deep, burying the stem up to the first true leaves. Tomatoes root along buried stems, giving a stronger plant. Add the cage or stake at planting, mulch with 1–2 inches of straw, and water in with about 1 gallon slowly so the whole root zone settles."
+        ],
+        "bullets": [
+          "5 gal minimum, 10 gal preferred; drainage holes essential.",
+          "Plant deep: bury stem to first true leaves.",
+          "Cage/stake goes in at planting, not later.",
+          "Mulch 1–2 inches; water in slowly with ~1 gallon."
+        ]
+      },
+      {
+        "heading": "Sun, spacing and airflow",
+        "paragraphs": [
+          "Tomatoes want 6–8+ hours of direct sun; below 6 they stretch, flower poorly and ripen slowly. One plant per 5-gallon pot is the spacing rule — two plants in one small pot compete for water and both lose. Give cages a few inches of air gap from walls and rails so leaves dry after rain, which slows fungal disease.",
+          "Prune with restraint. For indeterminate types, pinch suckers (the shoots in leaf joints) weekly if you are training to 1–2 stems. For determinate types, leave most suckers — the crop grows on them. Remove only yellowing lower leaves that touch the soil, and do it on a dry morning."
+        ],
+        "bullets": [
+          "6–8+ hrs sun; one plant per 5-gallon pot.",
+          "Airflow around leaves reduces fungal disease pressure.",
+          "Indeterminate: pinch suckers weekly. Determinate: mostly leave them.",
+          "Remove soil-touching lower leaves on a dry morning."
+        ]
+      },
+      {
+        "heading": "Watering and feeding: steady beats generous",
+        "paragraphs": [
+          "Uneven watering is the top container-tomato problem. Check daily in summer with a finger 2 inches down; a 5-gallon plant in full sun may need 0.5–1 gallon (2–4 L) on hot days as an example range, and 10-gallon pots buffer a missed day better. Water at the base in the morning, slowly, until a little drains — wet leaves overnight invite disease.",
+          "Feed every 2 weeks with a tomato or balanced fertilizer at label strength once fruit sets, and do not overdo nitrogen (lush leaves, few fruit). Blossom end rot — the dark sunken patch on fruit bottoms — is usually a watering-consistency problem affecting calcium uptake, not simply 'add calcium'. Steady moisture and mulch prevent more of it than any spray."
+        ],
+        "bullets": [
+          "Daily finger check in summer; morning base watering.",
+          "Example hot-day need: 0.5–1 gallon for a 5-gallon pot.",
+          "Feed every 2 weeks after fruit set; go easy on nitrogen.",
+          "Blossom end rot: fix watering consistency first."
+        ]
+      },
+      {
+        "heading": "Timing, harvest and beginner mistakes",
+        "paragraphs": [
+          "Start seed indoors 6–8 weeks before last frost or buy a sturdy transplant; plant out after last frost when nights stay above 50°F (10°C), after 7–10 days of hardening off. In Zone 6–7 that is often mid-May; Zone 8 gardeners plant weeks earlier, Zone 4–5 later. Cold soil stalls tomatoes even if the air feels mild.",
+          "Harvest when fruit is fully coloured but still firm, and pick cherries every 2–3 days to keep the plant producing. Common beginner mistakes: a 2-gallon pot 'for now', no support until the plant flops, watering leaves at night, and feeding heavily before fruit sets. An example starter spend — one 10-gallon bag, mix, cage and transplant — might be $35–70 depending on retailer; examples only, prices vary."
+        ],
+        "bullets": [
+          "Plant out after last frost, nights >50°F, hardened off 7–10 days.",
+          "Pick cherries every 2–3 days at full colour.",
+          "Biggest mistakes: tiny pot, late support, night leaf-watering.",
+          "Example starter budget $35–70 — an example, not a quote."
         ]
       }
     ],
@@ -491,16 +773,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Container Tomato Growing Guide for Beginners?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "What is the smallest pot for a tomato plant?",
+        "a": "Five gallons for determinate or cherry types; ten gallons is noticeably easier for moisture. A 2–3 gallon pot means constant watering stress and a small, unhappy plant."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Why are my tomato leaves curling?",
+        "a": "Common causes are heat and wind stress, uneven watering, or herbicide drift. Check soil moisture 2 inches down first, water steadily at the base, and make sure the plant is not baking against a hot wall."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How often should I water a potted tomato?",
+        "a": "Check daily in summer. Water when the top 2 inches are dry, slowly at the base in the morning until a little drains. Hot days may take 0.5–1 gallon for a 5-gallon pot as an example."
+      },
+      {
+        "q": "Determinate or indeterminate for a balcony?",
+        "a": "Determinate patio or cherry types for 5-gallon pots and simple supports. Indeterminate types need 10 gallons, a 5–6 ft cage, and weekly sucker pinching."
       }
     ],
     "relatedSlugs": [
@@ -518,16 +804,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Bucket",
+        "value": "5 gal, 6–10 drainage holes"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Best bets",
+        "value": "Peppers, beans, greens, potatoes"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Sun",
+        "value": "6–8 hrs fruiting, 3–5 greens"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based examples"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -539,19 +829,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Why the 5-gallon bucket is the small-space workhorse",
         "paragraphs": [
-          "Eight compact crops—bush beans, cherry tomatoes, peppers, lettuce, and radishes—that thrive in buckets. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "A food-grade 5-gallon bucket (about 19 L, roughly 12 inches across and 15 inches tall) holds enough soil to buffer a missed watering, fits a balcony corner, and costs little — often free from bakeries or a few dollars new as an example price. Drill 6–10 drainage holes in the base and a few low on the sides; a bucket without drainage is a swamp that rots roots.",
+          "Dark buckets heat up in full sun, which peppers and tomatoes enjoy but lettuce hates. In hot climates, wrap or shade the bucket sides for cool crops, group buckets so they shade each other, and mulch the surface. Place filled buckets where they will stay — a wet one can weigh 30–40 lb as an example range."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Drill 6–10 base drainage holes before filling.",
+          "Wet bucket example weight: 30–40 lb — position first, fill second.",
+          "Dark buckets overheat cool crops; shade sides in hot sun.",
+          "Food-grade buckets only if reusing; rinse well."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "The best bucket vegetables, with spacing",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Peppers are bucket royalty: one plant per bucket, 6–8 hours of sun, and warm soil. Bush beans give 2–3 plants per bucket and fix some of their own nitrogen. Determinate tomatoes and cucumbers (with a trellis) work at one plant per bucket. Potatoes are a classic: plant 2–3 seed potatoes in 6 inches of mix and hill up with more mix as stems grow, harvesting when foliage yellows.",
+          "For shade-tolerant buckets, grow cut-and-come-again lettuce, spinach, kale (1–2 plants), radishes and herbs. Carrots need depth — a bucket suits short or round varieties, sown thinly and kept moist until germination, which can take 14–21 days. Zucchini is possible at one plant per bucket but sprawls far beyond it; on a tiny balcony it usually bullies everything else."
+        ],
+        "bullets": [
+          "Pepper/tomato/cucumber: 1 plant per bucket, full sun.",
+          "Bush beans: 2–3 plants. Potatoes: 2–3 seed potatoes, hill as they grow.",
+          "Kale: 1–2 plants. Lettuce/spinach/radish: sow in rows or patches.",
+          "Carrots: short varieties only; germination 14–21 days, keep moist."
+        ]
+      },
+      {
+        "heading": "Soil mix, filling and feeding buckets",
+        "paragraphs": [
+          "Fill with potting mix, not garden soil — an example blend is 70% potting mix, 20% compost, 10% perlite. Leave 1–2 inches of headroom for watering, and mulch 1 inch on top. A 5-gallon bucket takes roughly 0.6–0.7 cubic feet of mix; a large bag fills several buckets, which is where the example economics work: mix plus a few buckets might be $25–50 as an example starter range.",
+          "Feed fruiting buckets every 2 weeks at half to full label strength once flowering starts; greens and beans need less — monthly light feeding is enough. Refresh the top few inches with compost between crops, and replace mix after a season of heavy feeders like tomatoes, or rotate that bucket to beans or greens next."
+        ],
+        "bullets": [
+          "Example mix: 70% potting mix, 20% compost, 10% perlite.",
+          "Leave 1–2 inches headroom; mulch 1 inch.",
+          "Fruiting crops: feed every 2 weeks from flowering.",
+          "Rotate heavy feeders; refresh top inches with compost."
+        ]
+      },
+      {
+        "heading": "Watering buckets through summer",
+        "paragraphs": [
+          "Buckets dry from the top and sides, so check daily in heat with a finger 2 inches down. A fruiting bucket in full sun may drink 0.5–1 gallon on a hot day as an example; greens in shade far less. Water slowly in the morning until it drains from the base, and use saucers or trays on balconies to protect neighbours and flooring.",
+          "Self-watering conversions (a reservoir in the bucket base with a wicking column) cut watering to every few days and suit travellers, but keep the reservoir mosquito-proof with a tight lid or screen. Whatever the system, consistency matters more than volume — feast-and-famine watering causes blossom end rot in tomatoes and peppers and bitter, bolted greens."
+        ],
+        "bullets": [
+          "Daily finger check in heat; morning watering to drainage.",
+          "Example hot-day use: 0.5–1 gallon per fruiting bucket.",
+          "Saucers/trays on balconies; empty standing water.",
+          "Consistent moisture prevents blossom end rot and bolting."
+        ]
+      },
+      {
+        "heading": "Timing, succession and what to skip",
+        "paragraphs": [
+          "Plant cool buckets (greens, peas, radish, kale) 2–4 weeks before last frost and warm buckets (pepper, tomato, cucumber, beans) after last frost with nights above 50°F (10°C), shifting by your USDA zone in the Northern Hemisphere. When lettuce bolts or beans finish, re-sow the same bucket within days — succession is how five buckets feed you all season.",
+          "Skip or think twice about: corn (needs a block for pollination and huge water), sprawling winter squash and pumpkins, and big indeterminate tomatoes without a tall cage. The bucket rewards compact, productive crops and punishes giants. No bucket guarantees a harvest — sun hours and watering consistency decide most outcomes."
+        ],
+        "bullets": [
+          "Cool crops before last frost; warm crops after, nights >50°F.",
+          "Re-sow finished buckets within days for succession.",
+          "Skip corn, pumpkins and sprawling squash in single buckets.",
+          "Compact varieties beat giants in 5 gallons."
         ]
       }
     ],
@@ -593,16 +932,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Best Vegetables to Grow in 5-Gallon Buckets?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How many pepper plants fit in a 5-gallon bucket?",
+        "a": "One. Two peppers in one bucket compete for water and both yield less. One well-fed plant in 6–8 hours of sun is the productive setup."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I grow potatoes in a bucket?",
+        "a": "Yes — plant 2–3 seed potatoes in about 6 inches of mix, hill up with more mix as stems reach 6–8 inches, keep moist, and harvest when foliage yellows and dies back."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Do buckets need drainage holes?",
+        "a": "Absolutely: 6–10 holes in the base. Without drainage, roots sit in water after rain and rot, and salts build up in the mix."
+      },
+      {
+        "q": "What grows in a bucket with only 4 hours of sun?",
+        "a": "Lettuce, spinach, kale, radishes, peas, parsley, mint and chives. Fruiting crops like peppers and tomatoes need about 6–8 hours to produce well."
       }
     ],
     "relatedSlugs": [
@@ -620,16 +963,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Containers",
+        "value": "Potting mix wins"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Example blend",
+        "value": "70% mix, 20% compost, 10% perlite"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Drainage",
+        "value": "Holes + coarse texture"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based guidance"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -641,19 +988,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "The short answer, and why it matters",
         "paragraphs": [
-          "Why lightweight container mix prevents root rot and compacted pots. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "For pots, buckets and grow bags, use potting mix. Garden soil is designed for the ground, where worms, roots and a huge soil volume manage water and air. In a container, garden soil compacts into a dense block: water either pools on top or runs down the sides, roots suffocate, and the pot becomes surprisingly heavy.",
+          "Potting mix is engineered for containers — typically peat or coir plus bark and perlite — so it stays open, drains freely yet holds moisture, and starts out largely free of weed seeds and soil diseases. That structure is exactly what roots in a finite pot need. Garden soil still belongs in raised beds mixed with compost, where volume forgives its density."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Containers: potting mix. Raised beds: soil + compost can work.",
+          "Garden soil in pots compacts, drains poorly, suffocates roots.",
+          "Potting mix starts cleaner: fewer weed seeds and soil diseases.",
+          "Structure (air + drainage) matters more than 'richness'."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "What is actually in potting mix",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "A typical bag blends sphagnum peat moss or coco coir for moisture holding, composted bark for structure, and perlite or pumice — the white gritty bits — for air spaces. Some mixes add a starter fertilizer charge that feeds for a few weeks, and lime to balance acidity. 'Moisture control' mixes add water-holding crystals or extra coir; they help small pots but can stay too wet for rosemary, thyme and succulents.",
+          "Seed-starting mix is a finer, lower-food version for germination. Cactus/succulent mix is grittier and faster-draining. Matching mix to job matters: seedlings in coarse bark mix struggle, and a tomato in seed mix starves without feeding. Read the bag's ingredient list rather than the marketing name."
+        ],
+        "bullets": [
+          "Peat/coir holds moisture; bark adds structure; perlite adds air.",
+          "Starter fertilizer in many mixes lasts only a few weeks.",
+          "Seed mix = fine and low-food. Cactus mix = gritty, fast drainage.",
+          "Moisture-control mixes can over-wet herbs like rosemary."
+        ]
+      },
+      {
+        "heading": "A reliable container blend and example costs",
+        "paragraphs": [
+          "For most vegetables and herbs, an example blend that works is roughly 70% quality potting mix, 20% finished compost for slow nutrition and biology, and 10% extra perlite for drainage in big pots. Herbs from dry hillsides (rosemary, thyme, sage) like it leaner and grittier — add more perlite and skip extra compost. Leafy greens and tomatoes appreciate the compost share.",
+          "Example economics: a large bag of potting mix might be $12–20 and compost $6–12 as example prices depending on retailer and region, filling several 5-gallon buckets. Reusing last year's mix is fine for greens and flowers after refreshing with compost and perlite; for tomatoes and peppers, fresh mix or a rotated crop reduces disease carryover."
+        ],
+        "bullets": [
+          "Example veg blend: 70% potting mix, 20% compost, 10% perlite.",
+          "Dry herbs: grittier, leaner, less compost.",
+          "Example prices only — mix $12–20, compost $6–12 per bag range.",
+          "Refresh reused mix; rotate heavy feeders to fresh mix."
+        ]
+      },
+      {
+        "heading": "Drainage, watering and the gravel myth",
+        "paragraphs": [
+          "Every container needs drainage holes; no mix fixes a sealed pot. The old advice to add a gravel layer at the bottom actually raises the wet zone closer to roots — a perched water table — so skip gravel and use uniform mix top to bottom, with a coffee filter or mesh over holes only to stop mix washing out.",
+          "Watering behaviour tells you if the mix is right: water should soak in within seconds, drain from the base within a minute, and leave the mix evenly damp. If water beads and runs off dry mix (peat can become hydrophobic), soak the pot in a tray of water for 20–30 minutes to rewet. If mix stays soggy for days, add perlite at repotting and check holes are not blocked."
+        ],
+        "bullets": [
+          "Drainage holes always; uniform mix, no gravel layer.",
+          "Good mix: absorbs fast, drains within about a minute.",
+          "Dry peat repels water — bottom-soak 20–30 minutes to rewet.",
+          "Soggy for days = blocked holes or mix too dense; add perlite."
+        ]
+      },
+      {
+        "heading": "When garden soil is acceptable, and mistakes",
+        "paragraphs": [
+          "In large raised beds (a foot or more deep) a blend of topsoil and compost is standard and economical, because volume and soil life buffer compaction. Even there, pure heavy clay straight from a dug hole underperforms; blend it. In pots under about 10 gallons, stay with potting mix blends.",
+          "Common mistakes: filling buckets with dug garden soil to save money and losing plants to root rot; using 'topsoil' bags (often dense and weedy) as potting mix; never feeding because 'the mix has fertilizer' months after it ran out; and reusing tomato mix for tomatoes year after year. Feed containers on a schedule — every 2 weeks for fruiting crops — because watering washes nutrients out."
+        ],
+        "bullets": [
+          "Raised beds 12+ inches deep: soil + compost blend is fine.",
+          "Pots under ~10 gallons: potting mix blends only.",
+          "Bagged 'topsoil' is not potting mix.",
+          "Feed on schedule; starter fertilizer runs out in weeks."
         ]
       }
     ],
@@ -695,16 +1091,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Potting Mix vs Garden Soil for Containers?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Can I mix garden soil with potting mix to save money?",
+        "a": "In big raised beds, yes. In small pots, even half garden soil compacts and drains poorly. A safer saving is refreshing used potting mix with compost and perlite for greens and flowers."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Why does water run straight through my pot?",
+        "a": "Very dry peat-based mix becomes hydrophobic, or the mix has shrunk from the pot edges. Bottom-soak the pot in a tray for 20–30 minutes, then water slowly from the top."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Do I need perlite if my mix already has it?",
+        "a": "For most herbs and greens, no. For big tomato/pepper buckets in rainy climates, an extra 10% perlite improves air and drainage noticeably."
+      },
+      {
+        "q": "How often should I replace potting mix?",
+        "a": "Refresh annually with compost; fully replace or rotate crops after heavy feeders like tomatoes. Mix that has collapsed into fine, dense sludge should be composted and replaced."
       }
     ],
     "relatedSlugs": [
@@ -722,16 +1122,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Trellis height",
+        "value": "4–6 ft for cucumbers/beans"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Pot anchor",
+        "value": "5 gal minimum for climbers"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Sun",
+        "value": "6–8 hrs for fruiting vines"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based layout examples"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -743,19 +1147,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Why vertical wins on a tiny patio",
         "paragraphs": [
-          "Grow cucumbers, snap peas, and pole beans upward using bamboo stakes or A-frame trellises. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Climbing crops turn wall and air space into growing space. A cucumber on a 5-ft trellis in one 5-gallon bag can out-produce two sprawling plants on the floor, with straighter fruit, better airflow and far less mildew because leaves dry quickly after rain. Peas, pole beans, cucumbers, small melons and trailing nasturtiums all climb willingly with a little guidance.",
+          "Vertical also fixes the light problem: a trellis at the back (north side in the Northern Hemisphere) lifts leaves into sun without shading shorter pots in front. Plan the shadow before you build — a 6-ft trellis on the south edge can shade everything behind it."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "One trellised cucumber beats two sprawling ones for space and disease.",
+          "Place trellises at the back/north side to avoid shading other pots.",
+          "Airflow up a trellis cuts mildew pressure versus ground sprawl.",
+          "Check lease rules before fixing anything to walls or railings."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Trellis options that fit small spaces",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "A bamboo teepee (3–5 poles, 5–6 ft, tied at the top) in a 5-gallon bag is the cheapest classic for beans and peas — an example cost of a few dollars for poles. A folding A-frame trellis straddles two pots and folds flat for winter. Wall grids, cable kits and netting on a freestanding frame suit renters who cannot drill; lean-to ladders and obelisks add structure in a single big pot.",
+          "Match strength to crop weight: peas and beans are light, cucumbers medium, small melons and squash heavy enough to need sturdy frames and fruit slings (old t-shirts or mesh bags) as fruit sizes up. Netting with 4–6 inch squares lets hands through for harvest; fine mesh traps fruit."
+        ],
+        "bullets": [
+          "Bamboo teepee: cheap, 5–6 ft, ideal for beans/peas in 5 gal.",
+          "A-frame: straddles pots, folds for storage.",
+          "Freestanding frames/netting for renters — no drilling.",
+          "Melons/squash: sturdy frame plus fruit slings."
+        ]
+      },
+      {
+        "heading": "Planting and training climbers",
+        "paragraphs": [
+          "Set the trellis in the pot at planting time, pushed deep or anchored to the pot rim, before roots fill the mix. Sow pole beans 1 inch deep, 4–6 seeds around a teepee in a 5-gallon bag, thinning to the strongest 3–4. Cucumbers: one plant per 5-gallon bag at the trellis base, planted out after last frost with nights above 50°F (10°C). Peas go in cool weather, 2–4 weeks before last frost, 2–3 inches apart along netting.",
+          "Train weekly: wind young stems gently around supports in the direction they naturally curl, and tie with soft twine or clips in a loose figure-eight so stems are not strangled. Cucumbers climb by tendrils and need stems guided to the net at first; beans twine on their own once they touch a pole."
+        ],
+        "bullets": [
+          "Install trellis at planting; anchor it against wind load.",
+          "Pole beans: 3–4 plants per 5-gal teepee. Cucumber: 1 per 5 gal.",
+          "Peas: cool season, 2–3 inch spacing along netting.",
+          "Tie loosely in figure-eights; check weekly as stems thicken."
+        ]
+      },
+      {
+        "heading": "Water, feed and harvest up high",
+        "paragraphs": [
+          "Climbers are thirsty because leaf area is large and pots are small. Check daily in summer; a fruiting cucumber in 5 gallons may need 0.5–1 gallon on hot days as an example range. Mulch 1 inch, water at the base in the morning, and feed fruiting vines every 2 weeks. Beans need less feeding — excess nitrogen gives leaves instead of pods.",
+          "Harvest is the production switch: pick cucumbers and beans every 2–3 days at eating size and the plant keeps flowering; leave overripe fruit hanging and it slows down. Peas picked daily from the bottom up keep coming for weeks in cool weather."
+        ],
+        "bullets": [
+          "Daily moisture check; morning base watering.",
+          "Feed cucumbers every 2 weeks; go lighter on beans.",
+          "Pick beans/cucumbers every 2–3 days to keep them producing.",
+          "Mulch 1 inch to steady soil moisture."
+        ]
+      },
+      {
+        "heading": "Wind, weight and common trellis mistakes",
+        "paragraphs": [
+          "A leafy trellis is a sail. On windy balconies, keep height to 4–5 ft, anchor frames to heavy pots or railings (where allowed), group pots for mutual shelter, and avoid top-heavy obelisks in light plastic pots. Wet soil weight helps stability — another reason climbers belong in 5-gallon-plus containers, not 2-gallon pots.",
+          "Other mistakes: netting squares too small to harvest through, trellis installed after vines have flopped and tangled, and planting a second climber 'for company' in the same small pot. One strong plant, trained weekly, beats two competitors. Example starter cost for poles, twine and a grow bag might be $15–30 as an example range."
+        ],
+        "bullets": [
+          "Windy balcony: cap trellis at 4–5 ft, anchor everything.",
+          "Netting squares 4–6 inches for harvest access.",
+          "One climber per 5-gallon pot; train weekly from the start.",
+          "Example starter cost $15–30 — examples only."
         ]
       }
     ],
@@ -797,16 +1250,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Vertical Trellis Ideas for Tiny Patios?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "What is the best trellis for cucumbers in a pot?",
+        "a": "A sturdy 4–6 ft A-frame, ladder or netting panel anchored in a 5-gallon-plus pot. Cucumbers climb by tendrils, so guide stems to the support weekly at first."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I grow pole beans on a balcony railing?",
+        "a": "If your lease allows it and the railing gets 6+ hours of sun, yes — train strings or netting from pot to rail. Otherwise a bamboo teepee in a 5-gallon bag does the same job without fixings."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How tall should a patio trellis be?",
+        "a": "Four to six feet suits cucumbers, beans and peas. On windy balconies stay near 4–5 ft and anchor the frame; taller trellises act as sails."
+      },
+      {
+        "q": "Why are my cucumber leaves mildewy on the trellis?",
+        "a": "Powdery mildew thrives in still, humid air. Space plants for airflow, water at the base in the morning, remove badly affected leaves, and avoid overhead watering in the evening."
       }
     ],
     "relatedSlugs": [
@@ -824,16 +1281,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Timeline",
+        "value": "7–10 days before planting out"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Day 1",
+        "value": "1–2 hrs shade, sheltered"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Warm crops",
+        "value": "Nights reliably >50°F"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based guidance"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -845,19 +1306,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "What hardening off actually does",
         "paragraphs": [
-          "A 7-day shade-to-sun transition schedule so indoor seedlings survive wind and sun. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Indoor seedlings have thin, soft leaves raised under still air and filtered light. Outdoor sun is far stronger, wind pulls moisture from leaves, and night temperatures swing. Hardening off is a 7–10 day transition that thickens leaf cuticles, slows soft growth and teaches the plant to handle real weather — skip it and even a mild sunny day can bleach leaves white and stall growth for weeks.",
+          "It applies to anything raised indoors or in a greenhouse: tomatoes, peppers, basil, cucumbers, flowers and herbs. Direct-sown and winter-sown seedlings are already hardened by life outside. Bought transplants from an outdoor nursery bench may need only a few days; soft greenhouse plants need the full schedule."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "7–10 days of gradually increasing outdoor exposure.",
+          "Prevents sunscald, wind wilt and transplant shock.",
+          "Winter-sown/direct-sown seedlings skip this step.",
+          "Soft greenhouse transplants need the full schedule."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "The day-by-day schedule",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Days 1–2: set seedlings outside in bright shade, sheltered from wind, for 1–2 hours, then bring them back in. Days 3–4: extend to 3–4 hours with an hour of gentle morning sun. Days 5–7: half to full days outside with increasing direct sun, watching for wilting that does not recover by evening. Days 8–10: full days and, if nights are mild enough for the crop, nights outside too.",
+          "Water before each outing so roots start moist, and check small cells twice a day — a 2-inch cell in wind and sun can dry in hours. If a heatwave or storm hits mid-schedule, pause a day in shade rather than pushing through; the calendar serves the plant, not the reverse."
+        ],
+        "bullets": [
+          "Days 1–2: 1–2 hrs shade. Days 3–4: 3–4 hrs + morning sun.",
+          "Days 5–7: half/full days, more sun. Days 8–10: full days + mild nights.",
+          "Water before outings; small cells dry fast in wind.",
+          "Pause in shade during heatwaves or storms."
+        ]
+      },
+      {
+        "heading": "Temperature rules by crop",
+        "paragraphs": [
+          "Cool crops — kale, lettuce, peas, spinach, parsley — tolerate nights in the 40s°F (4–9°C) and can harden off and plant out 2–4 weeks before last frost. Warm crops — tomatoes, peppers, basil, cucumbers, beans, squash — should not stay out below 50°F (10°C), and peppers and basil sulk below 55–60°F (13–16°C). A cold night can check growth for a week even if it does not kill.",
+          "Use your average last frost date (Northern Hemisphere zones 4–9 vary from February to late May) plus a 10-day forecast, not the date alone. Plant out on a calm, overcast afternoon or evening so the first full day is gentle, and water in well."
+        ],
+        "bullets": [
+          "Cool crops: nights in 40s°F OK, out 2–4 weeks before last frost.",
+          "Warm crops: nights reliably above 50°F before staying out.",
+          "Peppers/basil prefer nights above 55–60°F.",
+          "Plant out on a calm, cloudy afternoon; water in."
+        ]
+      },
+      {
+        "heading": "Sunscald, wind wilt and recovery",
+        "paragraphs": [
+          "White or papery patches on leaves a day after first sun exposure are sunscald — too much direct sun too soon. Move plants back to shade for a day, then resume with shorter sun periods. Severely scorched leaves will not heal, but the growing tip usually pushes fresh, tougher leaves within a week if roots are healthy.",
+          "Wilting in afternoon wind that recovers by morning is normal adjustment; wilting that persists after watering and a night indoors signals root damage or cells drying completely. Pot-bound seedlings with roots circling the cell should be potted up or planted out promptly once hardened — hardening off is not a reason to keep plants in tiny cells for extra weeks."
+        ],
+        "bullets": [
+          "Sunscald = white papery patches; step back to shade a day.",
+          "Afternoon wilt recovering overnight is normal adjustment.",
+          "Persistent wilt after watering = check roots and cell moisture.",
+          "Pot up root-bound seedlings; do not stall them in small cells."
+        ]
+      },
+      {
+        "heading": "Planting out day and the first week",
+        "paragraphs": [
+          "Dig the hole or prepare the pot first, water it, then set the seedling at the same depth it grew — except tomatoes, which go deep, buried to the first true leaves. Firm mix around roots to remove air pockets, water in slowly (about 1–2 cups for a small transplant, more for big pots), and mulch 1–2 inches keeping mulch off the stem.",
+          "Shade cloth or a light sheet over new transplants for 2–3 hot days eases the final step. Keep soil evenly moist for the first week while roots explore; after that, normal watering rhythms apply. Label rows and note the plant-out date — comparing it with last frost teaches you your microclimate better than any chart."
+        ],
+        "bullets": [
+          "Same depth as before; tomatoes buried deep to true leaves.",
+          "Water in, mulch 1–2 inches off the stem.",
+          "Shade new transplants 2–3 hot days if needed.",
+          "Even moisture for week one; note dates for next year."
         ]
       }
     ],
@@ -899,16 +1409,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete How to Harden Off Seedlings Before Planting Out?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Can I harden off seedlings in 3 days if I am in a hurry?",
+        "a": "Three days is risky for soft indoor plants — sunscald and stall often cost more time than the week saved. A minimum of 5–7 days with gradual sun is a safer compromise; bought outdoor-grown transplants may need less."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Do I bring seedlings in at night during hardening off?",
+        "a": "Yes, until the final days and only when nights suit the crop: cool crops tolerate 40s°F, warm crops like tomatoes and basil should stay above 50°F at night."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What if it rains during hardening off?",
+        "a": "Light rain is fine and even helpful. Bring seedlings under cover for heavy downpours or hail, which can shred soft leaves and wash out small cells."
+      },
+      {
+        "q": "My seedlings wilt every afternoon outside. Is that normal?",
+        "a": "Mild afternoon wilt that recovers by evening is normal adjustment. Water before outings, give shade at midday early on, and check that small cells are not drying out completely."
       }
     ],
     "relatedSlugs": [
@@ -926,16 +1440,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Light",
+        "value": "3–4 hrs direct or bright shade"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Best crops",
+        "value": "Lettuce, spinach, kale, mint"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Box depth",
+        "value": "6+ inches for greens"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based, slower growth"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -947,19 +1465,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Set honest expectations for a north balcony",
         "paragraphs": [
-          "Spinach, arugula, leaf lettuce, and mint that produce well with 3–4 hours of light. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "A north-facing balcony in the Northern Hemisphere may get 0–4 hours of direct sun, mostly in early morning or late evening in summer, plus bright reflected light. Fruiting crops will stretch and disappoint there, but leafy greens are built for exactly this: they photosynthesize efficiently in cool, diffuse light and bolt later than they would in hot sun.",
+          "Growth will be slower than a sunny garden — plan on harvests measured in handfuls and extra weeks to maturity. The compensation is quality: shade-grown lettuce and spinach stay tender and sweet longer into summer, and you water far less than a sun-baked balcony."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "0–4 hrs direct sun: grow leaves, not fruit.",
+          "Slower growth, later bolting, less watering than full sun.",
+          "Bright reflected light still counts; white walls help.",
+          "Southern Hemisphere: the shady side is south-facing — mirror the advice."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "The shade greens line-up, with spacing",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Cut-and-come-again lettuce mixes are the star: sow thickly in a box at least 6 inches deep, harvest outer leaves or shear at 2 inches, and expect 3–4 cuttings. Spinach prefers cool weather and 4–6 inch spacing; kale (dwarf or Russian types) at 1–2 plants per 3–5 gallon pot gives months of outer-leaf picking. Swiss chard tolerates partial shade and looks ornamental doing it.",
+          "Herbs for shade: mint (own pot, always), parsley, chives and cilantro in cool weather. Radishes need a bit more light and 1–2 inch spacing, maturing in 25–35 days. Peas climb happily in bright shade in spring. Avoid expecting much from basil, rosemary or peppers here without a grow light."
+        ],
+        "bullets": [
+          "Lettuce mixes: thick sowing, 6+ inch deep box, 3–4 cuttings.",
+          "Spinach 4–6 in spacing; kale 1–2 per 3–5 gal; chard for colour.",
+          "Shade herbs: mint solo, parsley, chives, cilantro (cool).",
+          "Radish 1–2 in spacing, 25–35 days; peas in spring."
+        ]
+      },
+      {
+        "heading": "Pots, mix and positioning for maximum light",
+        "paragraphs": [
+          "Use wide boxes and 3–5 gallon pots with drainage; light-coloured pots keep roots cooler. Potting mix with compost (an example 70/20/10 mix with perlite) holds moisture evenly, which greens love. Raise pots on a shelf or stand toward the railing edge where light is strongest, and use pale walls or a light-coloured backdrop to bounce light back onto leaves.",
+          "Rotate boxes a quarter-turn weekly so plants do not lean one way, and keep the tallest kale at the back so it does not shade lettuce. A small LED bar (an example $20–40 purchase) run 12–14 hours over a shelf turns a dim balcony into a reliable salad station in winter, when daylight is shortest."
+        ],
+        "bullets": [
+          "Wide boxes 6+ inches deep; 3–5 gal pots for kale/chard.",
+          "Position at railing edge; pale surfaces bounce light.",
+          "Rotate weekly; tallest plants at the back.",
+          "Optional LED bar 12–14 hrs for winter salad production."
+        ]
+      },
+      {
+        "heading": "Watering and feeding in shade",
+        "paragraphs": [
+          "Shade pots dry slowly, so the risk flips from drought to sogginess. Check moisture 1–2 inches down and water only when it is drying; in cool weather that may be every 4–7 days as an example rhythm, more in summer wind. Always drain saucers — greens sitting in water invite fungus gnats and root rot.",
+          "Feed lightly every 3–4 weeks with half-strength balanced fertilizer; shade growth is slow and heavy feeding gives soft, pest-prone leaves. Watch for slugs and snails, which love damp shade — check under pots in the evening and hand-pick. Aphids cluster on kale and chard; a firm water spray or insecticidal soap usually manages them."
+        ],
+        "bullets": [
+          "Water less often than sun pots; check 1–2 inches down.",
+          "Example rhythm: every 4–7 days in cool shade, adjust by finger test.",
+          "Feed half-strength every 3–4 weeks.",
+          "Slugs love damp shade — evening checks under pots."
+        ]
+      },
+      {
+        "heading": "Season plan and succession in low light",
+        "paragraphs": [
+          "Sow lettuce, spinach, peas and radish 2–4 weeks before last frost; kale and chard transplants go out around last frost. In summer, shade becomes an asset — sow lettuce every 2–3 weeks through the season while sunny gardens watch theirs bolt. In autumn, another round of spinach and kale carries into cold weather, often sweeter after light frost.",
+          "Mistakes to avoid: cramming fruiting crops into shade 'to try', overwatering because the surface looks dry while roots sit wet, and sowing one big batch of lettuce that matures all at once. Small, frequent sowings every 2–3 weeks match how a household actually eats salad."
+        ],
+        "bullets": [
+          "Spring: greens/peas 2–4 weeks before last frost.",
+          "Summer shade = anti-bolting advantage; sow lettuce every 2–3 weeks.",
+          "Autumn spinach/kale sweeten after light frost.",
+          "Small frequent sowings beat one big batch."
         ]
       }
     ],
@@ -1001,16 +1568,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Shade-Tolerant Greens for North-Facing Balconies?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Can lettuce grow with no direct sun at all?",
+        "a": "In bright shade with strong reflected light, lettuce grows slowly and stays tender. In deep shade with little sky view it stretches and stalls — a small LED lamp 12–14 hours a day fixes that."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Why is my shade kale leggy and pale?",
+        "a": "It wants more light than it is getting. Move it to the railing edge, rotate weekly, or add a lamp. Harvest outer leaves only so the plant keeps its light-catching canopy."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How often do I water greens on a north balcony?",
+        "a": "Check 1–2 inches down; water only when drying. In cool shade that might be every 4–7 days as an example, more in summer. Empty saucers after watering."
+      },
+      {
+        "q": "What herbs work in shade?",
+        "a": "Mint (in its own pot), parsley, chives and cilantro in cool weather. Basil and rosemary need strong sun or a grow light to stay compact and flavourful."
       }
     ],
     "relatedSlugs": [
@@ -1028,16 +1599,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Reservoir",
+        "value": "Bottom 1/4 of container"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Wick",
+        "value": "Soil column or fabric strip"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Refill rhythm",
+        "value": "Every 3–7 days typical"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based DIY examples"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1049,19 +1624,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "How a self-watering planter actually works",
         "paragraphs": [
-          "Simple wicking-reservoir setup for busy weeks when daily watering is tough. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "A self-watering planter stores water in a reservoir at the bottom and lets soil wick it upward by capillary action, so roots drink steadily instead of cycling between flood and drought. A fill tube lets you top up the reservoir without wetting leaves, and an overflow hole stops rain from turning the planter into a pond.",
+          "The payoff is consistency — the thing container tomatoes, peppers and herbs crave — plus freedom for long weekends. The trade-offs are weight, a little building effort, and the need to keep the reservoir mosquito-proof. It is not magic: in a July heatwave a big tomato can still empty a small reservoir in 2–3 days."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Reservoir + wicking soil = steady moisture from below.",
+          "Fill tube waters without wetting foliage.",
+          "Overflow hole prevents rain flooding.",
+          "Heatwaves still drain reservoirs fast — size generously."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Build one from two buckets or a tote",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "The classic build uses two 5-gallon buckets: drill holes in the base of the inner bucket (or cut a wicking cup from a small pot), set it inside the outer bucket on a spacer so a 3–4 inch reservoir sits below, and drill an overflow hole in the outer bucket just below the inner bucket's base. Add a 1-inch PVC or hose fill tube down one side. An example materials cost using new buckets and a short pipe might be $12–25; reclaimed food-grade buckets cut that sharply.",
+          "A simpler variant: a large tote with a perforated false bottom (an inverted smaller tray or drilled board) creating the reservoir, soil above, fill tube in the corner. Whatever the design, the wicking connection is non-negotiable — soil must touch reservoir water through holes or a soil-filled cup, or capillary action never starts."
+        ],
+        "bullets": [
+          "Two-bucket build: inner bucket holes + 3–4 inch reservoir.",
+          "Overflow hole just below inner bucket base level.",
+          "Fill tube (1-inch pipe) down one side to the reservoir.",
+          "Wicking contact between soil and water is essential."
+        ]
+      },
+      {
+        "heading": "Soil mix and first watering",
+        "paragraphs": [
+          "Use a peat- or coir-based potting mix with perlite — it wicks well. Heavy garden soil and very coarse bark mixes wick poorly and break the capillary chain. An example blend is 80% potting mix and 20% perlite, with compost kept modest because constantly moist, rich mix can sour. Fill, firm gently, and water from the top the first time to settle mix into the wicking cup.",
+          "Then fill the reservoir through the tube until water trickles from the overflow. For the first week, also top-water lightly every few days while roots grow down toward the moisture zone. After that, refill the reservoir when it runs low — many gardeners check with a dipstick (a wooden skewer down the fill tube) every 3–7 days depending on crop and weather."
+        ],
+        "bullets": [
+          "Wicking mix: peat/coir potting mix + perlite; avoid garden soil.",
+          "Top-water first week while roots reach the moisture zone.",
+          "Fill reservoir until overflow trickles; check with a skewer dipstick.",
+          "Example refill rhythm: every 3–7 days, faster in heat."
+        ]
+      },
+      {
+        "heading": "Best crops, feeding and mosquito control",
+        "paragraphs": [
+          "Thirsty, steady-moisture lovers shine: tomatoes (10-gallon-plus reservoir planters are ideal), peppers, cucumbers, lettuce, herbs and strawberries. Dry-loving rosemary, thyme, sage and succulents dislike constantly moist feet and belong in free-draining pots instead.",
+          "Feed through the reservoir at half strength every 2 weeks for fruiting crops, or use a modest amount of slow-release fertilizer in the mix — not both at full rate. Keep mosquitoes out: cap the fill tube, screen the overflow hole with fine mesh, and never leave open standing water. A drop of biological mosquito control (Bti) in the reservoir is an option some gardeners use per label directions."
+        ],
+        "bullets": [
+          "Best: tomato, pepper, cucumber, lettuce, herbs, strawberries.",
+          "Avoid: rosemary, thyme, sage, succulents — too wet.",
+          "Feed half-strength via reservoir every 2 weeks (fruiting).",
+          "Cap fill tube, screen overflow — no mosquito nursery."
+        ]
+      },
+      {
+        "heading": "Troubleshooting and honest limits",
+        "paragraphs": [
+          "If the reservoir stays full but soil is dry, the wick is broken: mix too coarse, wicking cup empty, or an air gap under the inner bucket. Repack the wicking zone with fine, moist mix. If soil stays soggy and smells sour, the reservoir is too high relative to soil depth or overflow is blocked — lower the water level and check drainage.",
+          "Salt build-up shows as white crust on the surface after months of bottom watering; flush from the top occasionally and let it drain. And be honest about scale: a self-watering bucket buys days, not weeks, in summer. For a two-week holiday, combine a big reservoir with shade, mulch and a neighbour check-in."
+        ],
+        "bullets": [
+          "Dry soil + full reservoir = broken wick; repack with fine mix.",
+          "Soggy/sour = water level too high or blocked overflow.",
+          "Flush from top occasionally to clear salt crust.",
+          "Buys days of freedom, not weeks, in summer heat."
         ]
       }
     ],
@@ -1103,16 +1727,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete DIY Self-Watering Planter Basics?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How long can a self-watering planter go without refilling?",
+        "a": "Typically 3–7 days depending on reservoir size, crop and weather. A fruiting tomato in July heat may need refilling every 2–3 days; lettuce in spring shade can go a week."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I use garden soil in a self-watering planter?",
+        "a": "No — it compacts and wicks poorly. Use a peat- or coir-based potting mix with perlite so capillary action can pull water upward."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Will mosquitoes breed in the reservoir?",
+        "a": "Only if they can reach standing water. Cap the fill tube, screen the overflow hole with fine mesh, and avoid open trays of water."
+      },
+      {
+        "q": "Which plants should not go in self-watering planters?",
+        "a": "Dry-loving rosemary, thyme, sage and succulents. Constantly moist mix rots their roots; give them gritty, free-draining pots instead."
       }
     ],
     "relatedSlugs": [
@@ -1130,16 +1758,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Essentials",
+        "value": "Trays, mix, light, labels"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Light",
+        "value": "14–16 hrs, 2–4 in above leaves"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Example budget",
+        "value": "$25–60 starter range"
+      },
+      {
+        "label": "Honesty",
+        "value": "Example prices, research-based"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1151,19 +1783,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "The true essentials (buy these first)",
         "paragraphs": [
-          "Trays, seed-starting mix, labels, and basic grow light placement without overspending. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "You need five things to start seeds well: containers with drainage (cell trays, 2-inch cells, or recycled pots with holes), fine seed-starting mix, seeds matched to your zone and season, strong light, and labels. Everything else is optimisation. A tray with a clear humidity dome helps germination, but the dome comes off as soon as seedlings emerge or they damp off.",
+          "Seed-starting mix is finer and lower in food than regular potting mix, which suits tiny seeds and tender roots. An example starter basket — one tray set, a bag of seed mix, labels, and 4–6 seed packets — might run $25–45 as an example range depending on retailer. Recycled yogurt cups with punched holes and toilet-roll tubes can cut container costs to near zero."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Essentials: drained containers, seed mix, seeds, light, labels.",
+          "Humidity dome on until sprouting, then off immediately.",
+          "Example starter basket: roughly $25–45 — examples only.",
+          "Recycled cups/tubes work if drainage holes are punched."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Light: the purchase that changes results",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "A south windowsill works for a few pots, but a simple LED shop light or grow bar 2–4 inches above seedlings for 14–16 hours produces stockier plants than any other single upgrade. An example basic 2-ft LED fixture might cost $20–40; add a plug timer (an example $8–15) so the schedule never depends on memory.",
+          "Hang or prop the light so height adjusts as seedlings grow — chains, stacked books or a simple shelf all work. Keep light close: seedlings stretching toward a distant lamp is the number one beginner problem, ahead of watering and feeding combined."
+        ],
+        "bullets": [
+          "Lamp 2–4 inches above leaves, 14–16 hours daily.",
+          "Example LED fixture $20–40; timer $8–15 — example prices.",
+          "Adjustable height as seedlings grow.",
+          "Leggy seedlings = light too far or too short a day."
+        ]
+      },
+      {
+        "heading": "Nice-to-have tools that earn their keep",
+        "paragraphs": [
+          "A heat mat speeds germination of peppers, tomatoes and basil, which like 75–85°F (24–29°C) soil; it is optional in a warm room and unneeded for cool crops like lettuce and peas. A spray bottle or gentle watering can prevents washing seeds out of cells. A small fan on low for a few hours daily strengthens stems and discourages damping-off fungus.",
+          "Also useful: a dibber or pencil for sowing holes, scissors for thinning, 3–4 inch pots for potting up, and a notebook or phone note for sowing dates. A soil thermometer is a luxury; a kitchen thermometer in the mix tells you enough. Buy the fan and spray bottle before the heat mat if budget is tight."
+        ],
+        "bullets": [
+          "Heat mat: helps peppers/tomatoes/basil; skip for cool crops.",
+          "Spray bottle for gentle watering; fan for strong stems.",
+          "Scissors for thinning; 3–4 inch pots for potting up.",
+          "Notebook for sowing dates beats memory every time."
+        ]
+      },
+      {
+        "heading": "Seeds: buy for your zone, space and season",
+        "paragraphs": [
+          "Choose varieties for containers and your USDA zone (Northern Hemisphere timing in this guide), and check days-to-maturity against your frost-free window. Determinate tomatoes, bush beans, compact peppers and cut-and-come-again lettuce suit small spaces. One packet holds far more seed than a balcony needs — share or store leftovers cool and dry; most vegetable seed keeps 2–4 years with declining germination.",
+          "Order or buy 4–6 weeks before your first indoor sowing date so packets are in hand. Resist the 30-packet bundle in year one: five crops you actually eat, sown at the right weeks, beat a drawer of expired ambitions. Example packet prices are often $2–5 each as an example range."
+        ],
+        "bullets": [
+          "Match variety to container size and zone; check days to maturity.",
+          "Determinate/bush/compact types for small spaces.",
+          "Store leftover seed cool, dry, labelled with year.",
+          "Start with ~5 crops you eat; expand next season."
+        ]
+      },
+      {
+        "heading": "Setup order and beginner mistakes",
+        "paragraphs": [
+          "Set up in this order: shelf or table near power, light hung and timer set, trays filled with pre-moistened mix, seeds sown at packet depth (roughly 2–3 times seed width), labels in, dome on, tray on heat mat if using. The moment green shows, dome off, light down close, fan on low, and water from below or by mist to keep stems dry.",
+          "Classic mistakes: sowing everything the same weekend regardless of crop timing, burying tiny seeds too deep (lettuce and many herbs need light or a dusting), leaving the dome on after sprouting, and forgetting labels. Damping off — seedlings pinching at the base and toppling — comes from soggy mix, still air and dirty trays; clean trays, airflow and surface drying prevent most of it."
+        ],
+        "bullets": [
+          "Pre-moisten mix before sowing; depth ≈ 2–3× seed width.",
+          "Dome off at first green; light close; fan on low.",
+          "Stagger sowing by crop timing, not one big weekend.",
+          "Clean trays + airflow prevent damping off."
         ]
       }
     ],
@@ -1205,16 +1886,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Beginner Seed-Starting Supply Checklist?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "What do I absolutely need to start seeds indoors?",
+        "a": "Drained containers, seed-starting mix, seeds, strong light (sunny sill or lamp 2–4 inches above leaves for 14–16 hours), and labels. A timer and small fan are the best cheap upgrades."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Is a heat mat necessary?",
+        "a": "Not in a warm room, but it speeds peppers, tomatoes and basil, which germinate best at 75–85°F soil. Cool crops like lettuce and peas do not need one."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Can I reuse last year's seed-starting mix?",
+        "a": "Fresh mix is safer for seedlings because old mix can carry damping-off fungi. Reuse old mix for potting up larger plants or in outdoor containers instead."
+      },
+      {
+        "q": "How much does a beginner setup cost?",
+        "a": "As an example range, $25–60 covers trays, mix, labels, a few seed packets and possibly a basic LED light, depending on retailer and what you recycle. Treat figures as examples, not quotes."
       }
     ],
     "relatedSlugs": [
@@ -1232,16 +1917,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Hemisphere",
-        "value": "Northern (US Zones 4–9)"
+        "label": "Timing",
+        "value": "2–4 weeks before planting out"
       },
       {
-        "label": "Space",
-        "value": "Balcony / Sill / Patio"
+        "label": "Soil refresh",
+        "value": "Top 1/3 replaced with compost mix"
       },
       {
-        "label": "Guarantee",
-        "value": "No Harvest Claims"
+        "label": "Check",
+        "value": "Drainage, weight, lease rules"
+      },
+      {
+        "label": "Honesty",
+        "value": "Research-based checklist"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1253,19 +1942,68 @@
     "honestyLabel": "Research-based gardening guide for Northern Hemisphere temperate zones. Local microclimates and frost dates vary—check your local extension office.",
     "sections": [
       {
-        "heading": "Container & Light Basics",
+        "heading": "Start with inspection: pots, drainage, structure",
         "paragraphs": [
-          "Scrub old pots, top-dress with compost, and check balcony weight limits before planting. Container plants dry out faster than in-ground beds, so choosing at least a 6-inch pot for herbs and 5-gallon (19 L) containers for fruiting crops makes watering much easier."
+          "Before new plants, audit what winter left behind. Empty dead annuals, shake out old roots, and check every pot for cracks and blocked drainage holes — poke holes clear with a stick. Terracotta that froze while wet may be spalling; plastic that went brittle in sun can split under wet soil weight. Replace failures now, not after planting.",
+          "Check the balcony itself: sweep debris from corners and the drain, confirm water flows away from the door threshold, and re-check lease or building rules on railing planters, weight and watering runoff. A watered 5-gallon pot can weigh 25–35 lb as an example, so plan where heavy pots sit — spread along the wall side, not clustered at the outer edge."
         ],
         "bullets": [
-          "Always use potting mix—never dense yard dirt—in containers.",
-          "Water deeply until moisture drains from the bottom holes."
+          "Clear blocked drainage holes; replace cracked/brittle pots.",
+          "Sweep corners and drain; check water flow away from door.",
+          "Re-check lease rules: railings, weight, runoff.",
+          "Heavy pots spread along wall side, not outer edge."
         ]
       },
       {
-        "heading": "Seasonal Timing & Troubleshooting",
+        "heading": "Refresh soil instead of replacing everything",
         "paragraphs": [
-          "Watch nighttime temperatures as closely as daytime highs; warm-season crops like basil and tomatoes prefer nights consistently above 50°F (10°C)."
+          "Last year's container mix is tired, compacted and low on food, but rarely needs total replacement. For most pots, remove the top third, loosen the rest, and refill with fresh potting mix blended with compost — an example refresh blend is 60% fresh potting mix, 30% compost, 10% perlite. Work in a modest amount of slow-release or balanced fertilizer for hungry crops.",
+          "Exceptions: mix from diseased tomatoes or peppers should not host the same family again — rotate that pot to beans, greens or flowers, or replace mix fully. Mix that smells sour or has collapsed into sludge gets composted and replaced. Old mix in good condition can be revived for herbs and greens with compost and perlite."
+        ],
+        "bullets": [
+          "Remove top 1/3; refill with fresh mix + compost + perlite.",
+          "Example refresh blend: 60/30/10 mix/compost/perlite.",
+          "Diseased tomato/pepper mix: rotate crop family or replace.",
+          "Sour, sludgy mix: compost it and start fresh."
+        ]
+      },
+      {
+        "heading": "Clean tools, trays and watering gear",
+        "paragraphs": [
+          "Scrub pots and seed trays with hot soapy water; for disease-prone reuse, a soak in a dilute bleach solution (about 1 part bleach to 9 parts water, per label safety guidance) followed by thorough rinsing and air-drying reduces carryover. Clean pruners and trowels, sharpen or replace rusty blades, and check watering cans, hoses and drip lines for leaks and blocked emitters before the season depends on them.",
+          "Test self-watering reservoirs and overflow holes now with plain water. Replace perished twine, brittle plant ties and sun-rotted netting. An example spring refresh spend — compost, a bag of mix, ties and labels — might be $20–45 as an example range if pots and tools survive."
+        ],
+        "bullets": [
+          "Hot soapy scrub; dilute bleach soak for disease-prone pots, rinse well.",
+          "Check hoses, drip emitters, reservoirs and overflow holes.",
+          "Replace brittle ties/netting before plants depend on them.",
+          "Example refresh spend $20–45 — examples only."
+        ]
+      },
+      {
+        "heading": "Plan the season on paper before planting",
+        "paragraphs": [
+          "Sketch the balcony with sun hours marked: fruiting crops in the 6–8 hour zone, greens and herbs in 3–5 hours, trellises at the back so they do not shade shorter pots. List crops by planting window — cool crops (lettuce, peas, radish, kale) 2–4 weeks before last frost, warm crops (tomato, pepper, cucumber, basil, beans) after last frost with nights above 50°F (10°C), adjusted for your USDA zone in the Northern Hemisphere.",
+          "Order seeds and transplants against that plan, not against spring enthusiasm. Succession dates go on the calendar now: lettuce and radish every 2–3 weeks, beans in two sowings. A one-page plan prevents the classic April mistake of ten tomato seedlings and nowhere sunny to put them."
+        ],
+        "bullets": [
+          "Map sun hours; fruiting 6–8 hrs, greens 3–5 hrs, trellis at back.",
+          "Cool crops before last frost; warm crops after, nights >50°F.",
+          "Calendar succession sowings every 2–3 weeks.",
+          "Buy seeds/transplants to the plan, not the display rack."
+        ]
+      },
+      {
+        "heading": "First plantings and early-season care",
+        "paragraphs": [
+          "Start with the cold-tolerant wave: lettuce boxes, radish rows, pea netting and kale pots, watered in and mulched 1 inch once seedlings are up. Keep frost cloth handy for late cold snaps; a single sheet over pots can save a planting when nights dip below freezing. Harden off any indoor-raised seedlings 7–10 days before they join the balcony permanently.",
+          "Feed lightly as growth starts — half-strength every 2–3 weeks for greens, stepping up for fruiting crops after flowering. Inspect weekly under leaves for aphids while populations are small. The cleanup hour you spent on drainage and soil now pays out all season in fewer emergencies."
+        ],
+        "bullets": [
+          "First wave: lettuce, radish, peas, kale; mulch 1 inch.",
+          "Frost cloth ready for late cold snaps.",
+          "Harden indoor seedlings 7–10 days before plant-out.",
+          "Weekly under-leaf pest checks while numbers are small."
         ]
       }
     ],
@@ -1307,16 +2045,20 @@
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Spring Balcony Cleanup & Soil Refresh Checklist?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Can I reuse last year's potting mix?",
+        "a": "Usually yes with a refresh: remove the top third, loosen the rest, and refill with fresh mix, compost and perlite. Replace mix from diseased tomatoes/peppers or rotate that pot to a different crop family."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "When should I clean up the balcony for spring?",
+        "a": "About 2–4 weeks before your first plantings — roughly late winter to early spring depending on zone. That leaves time to repair pots, refresh soil and order seeds before cool crops go out."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How do I disinfect pots before reusing them?",
+        "a": "Scrub with hot soapy water, then optionally soak in about 1 part bleach to 9 parts water following label safety guidance, rinse thoroughly and air-dry before filling."
+      },
+      {
+        "q": "What should I plant first on a spring balcony?",
+        "a": "Cold-tolerant crops: lettuce, spinach, radishes, peas and kale, about 2–4 weeks before last frost. Warm crops like tomatoes, peppers and basil wait until after last frost with nights above 50°F."
       }
     ],
     "relatedSlugs": [

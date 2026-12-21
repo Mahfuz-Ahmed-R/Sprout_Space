@@ -90,21 +90,27 @@ export default async function ArticlePage({ params }: Props) {
           <span>{post.readTime}</span>
         </div>
 
-        <Image
-          src={post.image}
-          alt={post.imageAlt}
-          width={1200}
-          height={800}
-          priority
-          style={{ width: "100%", height: "auto", borderRadius: "var(--radius)", marginBottom: "18px" }}
-        />
+        <figure className="article-hero">
+          <Image
+            src={post.image}
+            alt={post.imageAlt}
+            width={1600}
+            height={1000}
+            priority
+            className="zoom-img"
+          />
+          <figcaption>
+            Editorial cover image for this guide — illustration, not a photo of our own garden or
+            a harvest result.
+          </figcaption>
+        </figure>
 
         <div className="honesty-banner">
           <strong>Editorial Note:</strong> {post.honestyLabel}
         </div>
 
         {post.keyFacts.length > 0 && (
-          <div className="facts-grid">
+          <div className="facts-grid facts-prominent" aria-label="Key facts">
             {post.keyFacts.map((f, i) => (
               <div key={i} className="fact-box">
                 <span>{f.label}</span>
@@ -184,23 +190,48 @@ export default async function ArticlePage({ params }: Props) {
           </nav>
         )}
 
-        {post.sections.map((sec, idx) => (
-          <div key={idx}>
-            <section id={`sec-${idx}`} className="article-section">
-              <h2>{sec.heading}</h2>
-              {sec.paragraphs.map((p, pIdx) => (
-                <p key={pIdx}>{p}</p>
-              ))}
-              {sec.bullets && sec.bullets.length > 0 && (
-                <ul>
-                  {sec.bullets.map((b, bIdx) => (
-                    <li key={bIdx}>{b}</li>
-                  ))}
-                </ul>
+        {post.sections.map((sec, idx) => {
+          const breakPost =
+            idx === 1 ? related[0] : idx === 3 ? related[1] : undefined;
+          return (
+            <div key={idx}>
+              <section id={`sec-${idx}`} className="article-section">
+                <h2>{sec.heading}</h2>
+                {sec.paragraphs.map((p, pIdx) => (
+                  <p key={pIdx}>{p}</p>
+                ))}
+                {sec.bullets && sec.bullets.length > 0 && (
+                  <ul>
+                    {sec.bullets.map((b, bIdx) => (
+                      <li key={bIdx}>{b}</li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+              {breakPost && (
+                <figure className="article-break">
+                  <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
+                    <Image
+                      src={breakPost.image}
+                      alt={breakPost.imageAlt}
+                      width={1200}
+                      height={800}
+                      className="zoom-img"
+                    />
+                  </Link>
+                  <figcaption>
+                    Editorial cover from our related guide,{" "}
+                    <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
+                      {breakPost.title}
+                    </Link>{" "}
+                    — illustration, not a photo of our own garden or results. Tap to read that
+                    guide next.
+                  </figcaption>
+                </figure>
               )}
-            </section>
-          </div>
-        ))}
+            </div>
+          );
+        })}
 
         {post.faqs.length > 0 && (
           <section className="tool-box" id="faq">
@@ -222,13 +253,13 @@ export default async function ArticlePage({ params }: Props) {
           <div className="grid-3">
             {related.slice(0, 3).map((rel) => (
               <article key={rel.slug} className="card">
-                <Link href={`/${SITE_CONFIG.postRoute}/${rel.slug}`}>
+                <Link href={`/${SITE_CONFIG.postRoute}/${rel.slug}`} className="card-media">
                   <Image
                     src={rel.image}
                     alt={rel.imageAlt}
                     width={1200}
                     height={800}
-                    style={{ width: "100%", height: "150px", objectFit: "cover" }}
+                    className="zoom-img"
                   />
                 </Link>
                 <div className="card-body">
