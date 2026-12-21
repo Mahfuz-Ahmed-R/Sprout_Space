@@ -1,0 +1,27 @@
+# Sprout Space
+
+> Container gardening tips, balcony layouts, and seed-starting calendars by zone.
+
+Sprout Space shares beginner-friendly container, windowsill, and balcony gardening guides.
+
+## Categories
+- Small Space Gardening Ideas: /category/small-space-gardening-ideas
+- Container Garden Tips: /category/container-garden-tips
+- Seed Starting Calendar and Tips: /category/seed-starting-calendar-and-tips
+- Indoor Herb Garden Ideas: /category/indoor-herb-garden-ideas
+- Balcony Garden Ideas: /category/balcony-garden-ideas
+
+## Articles
+- Seed Starting Calendar by Zone (Northern Hemisphere): /blog/seed-starting-calendar-by-zone-northern-hemisphere
+- Winter Sowing in Milk Jugs: Step-by-Step Guide: /blog/winter-sowing-in-milk-jugs-step-by-step-guide
+- Apartment Balcony Vegetable Garden Layout: /blog/apartment-balcony-vegetable-garden-layout
+- Indoor Herb Garden on a Sunny Windowsill: /blog/indoor-herb-garden-on-a-sunny-windowsill
+- Container Tomato Growing Guide for Beginners: /blog/container-tomato-growing-guide-for-beginners
+- Best Vegetables to Grow in 5-Gallon Buckets: /blog/best-vegetables-to-grow-in-5-gallon-buckets
+- Potting Mix vs Garden Soil for Containers: /blog/potting-mix-vs-garden-soil-for-containers
+- Vertical Trellis Ideas for Tiny Patios: /blog/vertical-trellis-ideas-for-tiny-patios
+- How to Harden Off Seedlings Before Planting Out: /blog/how-to-harden-off-seedlings-before-planting-out
+- Shade-Tolerant Greens for North-Facing Balconies: /blog/shade-tolerant-greens-for-north-facing-balconies
+- DIY Self-Watering Planter Basics: /blog/diy-self-watering-planter-basics
+- Beginner Seed-Starting Supply Checklist: /blog/beginner-seed-starting-supply-checklist
+- Spring Balcony Cleanup & Soil Refresh Checklist: /blog/spring-balcony-cleanup-soil-refresh-checklist
