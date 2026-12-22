@@ -100,40 +100,59 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Write your average last frost date at the top of the calendar",
+      "Count back 6-8 weeks for tomatoes, 8-10 weeks for peppers",
+      "Stagger lettuce and radish sowings every 2-3 weeks",
+      "Label every tray with variety and sowing date",
+      "Check the 10-day forecast before moving seedlings out"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Indoor Seed-Starting Windows by Last Frost (Northern Hemisphere)",
       "headers": [
         "USDA Zone",
         "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Tomatoes/Peppers Indoors",
+        "Hardy Greens Direct Sow"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
+          "Zone 4",
+          "Mid to late May",
+          "Early to mid April",
           "Late April"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
+          "Zone 5",
+          "Late April to mid May",
+          "Late March to early April",
+          "Mid April"
+        ],
+        [
+          "Zone 6",
+          "Mid to late April",
+          "Early to mid March",
           "Late March"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
+          "Zone 7",
+          "Early to mid April",
+          "Late February to early March",
+          "Mid March"
+        ],
+        [
+          "Zone 8",
+          "Mid March",
+          "Late January to early February",
           "February"
+        ],
+        [
+          "Zone 9",
+          "February",
+          "Early to mid January",
+          "January"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "General planning ranges from USDA zone averages; your microclimate and 10-day forecast decide the real date."
     },
     "faqs": [
       {
@@ -259,40 +278,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Rinse jugs and drill 4-6 drainage holes in each base",
+      "Use 3-4 inches of moist potting mix, not garden soil",
+      "Sow seeds at packet depth and label inside and outside",
+      "Tape the jug closed, cap off, and set it in snow or rain",
+      "Transplant when seedlings have 2-3 true leaves"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Winter Sowing Windows by Crop (Northern Hemisphere)",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Crop",
+        "Sow in Jugs",
+        "Typical Sprouting"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Kale and spinach",
+          "December to January",
+          "Late winter, as days lengthen"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Lettuce and peas",
+          "January to February",
+          "2-4 weeks before last frost"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Perennial flowers",
+          "December to January",
+          "Spring, after cold weeks"
+        ],
+        [
+          "Broccoli and cabbage",
+          "January to February",
+          "Late winter"
+        ],
+        [
+          "Tomatoes (riskier)",
+          "February to March",
+          "After frost risk drops"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Timing is a planning range for cold-winter zones; warm zones sow later and watch for early sprouting in a warm spell."
     },
     "faqs": [
       {
@@ -418,40 +444,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Map sun hours on the balcony before buying pots",
+      "Keep a 24-inch walkway clear to the door",
+      "Put the tallest trellis at the back, low greens in front",
+      "Group pots so one watering can reaches every plant",
+      "Leave saucers under pots to protect the balcony floor"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Balcony Layout by Sun Zone: Pot Sizes and Spacing",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Balcony Zone",
+        "Good Crops",
+        "Pot Size",
+        "Spacing"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Sunniest rail, 6+ hrs",
+          "Tomatoes, peppers",
+          "5-10 gal",
+          "One plant per pot"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Middle, 4-6 hrs",
+          "Beans, cucumbers on trellis",
+          "3-5 gal",
+          "2-3 plants per pot"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Shaded corner, 3-4 hrs",
+          "Lettuce, spinach, herbs",
+          "1-2 gal or trough",
+          "4-6 in apart"
+        ],
+        [
+          "Floor edge",
+          "Potatoes, dwarf fruit",
+          "7-10 gal grow bag",
+          "One per bag"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Check lease rules and balcony weight limits before placing large wet pots; a soaked 10-gallon pot can weigh 60 lb or more."
     },
     "faqs": [
       {
@@ -577,40 +610,53 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Choose pots with drainage holes and saucers",
+      "Fill with indoor potting mix, not garden soil",
+      "Rotate pots a quarter turn every 2-3 days",
+      "Pinch basil tips weekly to keep plants bushy",
+      "Harvest little and often, never more than a third at once"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Windowsill Herbs: Pot, Light and Watering Guide",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Herb",
+        "Pot Size",
+        "Light",
+        "Watering"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Basil",
+          "6-8 in",
+          "6+ hrs or lamp 14-16 hrs",
+          "Keep evenly moist"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Mint",
+          "8 in, alone",
+          "4-6 hrs",
+          "Moist, it spreads fast"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Parsley",
+          "6-8 in deep",
+          "4-6 hrs",
+          "Even moisture, slow to sprout"
+        ],
+        [
+          "Chives",
+          "6 in",
+          "4-6 hrs",
+          "Water when top inch dries"
+        ],
+        [
+          "Rosemary",
+          "8 in terracotta",
+          "6+ hrs",
+          "Dry between waterings"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "South or west windows suit basil and rosemary; add a simple LED lamp 4-6 inches above leaves if stems stretch."
     },
     "faqs": [
       {
@@ -736,40 +782,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Pick a pot with drainage holes, 5 gallons minimum",
+      "Bury the stem deep, up to the first true leaves",
+      "Install the cage or stake on planting day",
+      "Water at the base, morning, until it drains through",
+      "Remove suckers on vine types if space is tight"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Container Tomatoes by Type: Pot and Support Sizes",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Tomato Type",
+        "Pot Size",
+        "Support",
+        "Feeding"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Dwarf / patio",
+          "3-5 gal",
+          "18-24 in cage",
+          "Every 2 weeks"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Determinate (bush)",
+          "5-7 gal",
+          "3 ft cage or stake",
+          "Every 2 weeks"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Indeterminate (vine)",
+          "10 gal or larger",
+          "5-6 ft trellis",
+          "Weekly once fruiting"
+        ],
+        [
+          "Cherry tomato",
+          "5-10 gal",
+          "4-6 ft support",
+          "Every 1-2 weeks"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "One plant per pot. Consistent watering matters more than extra fertilizer; swings cause blossom end rot and splitting."
     },
     "faqs": [
       {
@@ -895,40 +948,52 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Drill 5-8 drainage holes in each bucket base",
+      "Fill with container potting mix, not garden soil",
+      "One large plant per bucket, no crowding",
+      "Mulch the surface 1-2 inches to slow drying",
+      "Feed every 2 weeks once plants are growing fast"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Best Bucket Vegetables: Plants per Bucket and Timing",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Vegetable",
+        "Plants per 5-Gal Bucket",
+        "Days to Harvest"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Pepper",
+          "1",
+          "60-80 after transplant"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Bush beans",
+          "3-4",
+          "50-60 from seed"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Cucumber (trellised)",
+          "1-2",
+          "50-65 from seed"
+        ],
+        [
+          "Kale",
+          "1-2",
+          "55-75 from seed"
+        ],
+        [
+          "Potatoes",
+          "2-3 seed pieces",
+          "70-90 from planting"
+        ],
+        [
+          "Zucchini (compact)",
+          "1",
+          "45-55 from seed"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Days are seed-packet planning ranges; sun under 6 hours stretches every timeline."
     },
     "faqs": [
       {
@@ -1054,40 +1119,42 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Never fill pots with straight garden soil",
+      "Pre-moisten dry mix before filling pots",
+      "Fill to 1 inch below the rim for watering space",
+      "Press lightly, do not pack the mix hard",
+      "Refresh the top 2 inches with compost mid-season"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Simple Container Mix Recipe by Volume",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Ingredient",
+        "Share",
+        "Job in the Mix"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Coco coir or peat",
+          "70%",
+          "Holds moisture evenly"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Perlite",
+          "20%",
+          "Air pockets and drainage"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Compost",
+          "10%",
+          "Gentle starter nutrition"
+        ],
+        [
+          "Slow-release fertilizer",
+          "Label rate",
+          "Feeds for the first weeks"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Example blend for most vegetables and herbs. Succulents want more perlite; thirsty tomatoes want more coir."
     },
     "faqs": [
       {
@@ -1213,40 +1280,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Measure patio height before buying a trellis",
+      "Anchor the frame before vines add weight",
+      "Tie main stems loosely every 8-12 inches",
+      "Keep the base clear so you can water and harvest",
+      "Check ties weekly so stems are not strangled"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Trellis Height Guide by Climbing Crop",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Crop",
+        "Trellis Height",
+        "Pot Size"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Peas",
+          "3-4 ft",
+          "3-5 gal or trough"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Pole beans",
+          "5-6 ft",
+          "5 gal"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Cucumber",
+          "4-5 ft",
+          "5 gal"
+        ],
+        [
+          "Cherry tomato",
+          "5-6 ft",
+          "5-10 gal"
+        ],
+        [
+          "Mini melon",
+          "5-6 ft plus slings",
+          "7-10 gal"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Anchor every trellis to a rail or wall; a loaded bean trellis catches wind like a sail."
     },
     "faqs": [
       {
@@ -1372,40 +1446,42 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Start on a calm, cloudy day if you can",
+      "Water before the first trip outside",
+      "Add an hour or two of sun each day",
+      "Watch for white, scorched leaf patches",
+      "Plant out in the evening, not midday heat"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "7-Day Hardening-Off Schedule",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Day",
+        "Time Outside",
+        "Conditions"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Day 1-2",
+          "1-2 hours",
+          "Full shade, no wind"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Day 3-4",
+          "3-4 hours",
+          "Morning sun, then shade"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Day 5-6",
+          "5-6 hours",
+          "Mostly sun, watch wilting"
+        ],
+        [
+          "Day 7",
+          "Full day",
+          "Plant out if nights stay mild"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Bring seedlings in if frost, hail or strong wind is forecast; tender crops need nights above about 50°F / 10°C."
     },
     "faqs": [
       {
@@ -1531,40 +1607,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Use light-coloured pots to reflect extra light",
+      "Sow small batches every 2-3 weeks",
+      "Keep soil evenly moist, shade pots dry slower",
+      "Harvest outer leaves, leave the centre growing",
+      "Move pots to the brightest edge of the balcony"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Shade Greens: Light Needs and Harvest Timing",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Green",
+        "Light That Works",
+        "Harvest From"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Lettuce",
+          "3-4 hrs",
+          "30-45 days, cut outer leaves"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Spinach",
+          "3-4 hrs",
+          "40-50 days"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Kale",
+          "4-5 hrs",
+          "55-75 days"
+        ],
+        [
+          "Arugula",
+          "3-4 hrs",
+          "30-40 days"
+        ],
+        [
+          "Mint and parsley",
+          "3-5 hrs",
+          "Snip once established"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "North-facing light grows leaves, not fruit; expect slower growth and harvest little and often."
     },
     "faqs": [
       {
@@ -1690,40 +1773,52 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Drill the overflow hole 2-3 inches above the base",
+      "Seat the wicking cup so it reaches the reservoir",
+      "Pack moist mix into the wick with no air gaps",
+      "Fill the reservoir until water exits the overflow",
+      "Top-water for the first week while roots reach down"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Self-Watering Planter Parts and Example Costs",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Part",
+        "Size",
+        "Example Cost"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Outer bucket or tote",
+          "5 gal",
+          "$5"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Inner pot or colander",
+          "3 gal",
+          "$4"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Wicking cup / net pot",
+          "3 in",
+          "$2"
+        ],
+        [
+          "Overflow tube or drill hole",
+          "1/2 in",
+          "$1"
+        ],
+        [
+          "Potting mix",
+          "About 2.5 gal",
+          "$6"
+        ],
+        [
+          "Total example build",
+          "",
+          "$18"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Example prices only; thrift-store buckets and reused pots can bring the build under $10."
     },
     "faqs": [
       {
@@ -1849,40 +1944,57 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Buy mix labelled seed-starting, fine and sterile",
+      "Set the lamp 2-4 inches above seedlings",
+      "Run lights 14-16 hours a day on a timer",
+      "Bottom-water trays to keep leaves dry",
+      "Label variety and sowing date on every row"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Starter Seed Kit: Quantities and Example Budget",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Item",
+        "Quantity",
+        "Example Cost"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Seed trays or cell packs",
+          "2 trays",
+          "$8"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Seed-starting mix",
+          "8 qt bag",
+          "$7"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "LED shop light or lamp",
+          "1",
+          "$18"
+        ],
+        [
+          "Spray bottle",
+          "1",
+          "$3"
+        ],
+        [
+          "Labels and marker",
+          "50 labels",
+          "$4"
+        ],
+        [
+          "Seed packets",
+          "6 varieties",
+          "$12"
+        ],
+        [
+          "Total example kit",
+          "",
+          "$52"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Example prices only. A sunny south window can replace the lamp for the first season."
     },
     "faqs": [
       {
@@ -2008,40 +2120,47 @@
       }
     ],
     "checklist": [
-      "Check pot drainage holes before filling with container potting mix",
-      "Confirm sunlight hours (full sun = 6+ hrs; partial = 3–5 hrs)",
-      "Label every seed tray or pot with variety name and sowing date",
-      "Check balcony lease rules and weight limits before placing heavy wet pots"
+      "Empty and scrub pots before refilling",
+      "Check drainage holes are clear",
+      "Mix in compost and a handful of perlite",
+      "Test last year's mix: if it stays soggy, replace it",
+      "Wash hands and tools after handling old soil"
     ],
     "table": {
-      "caption": "Sample Indoor Seed-Starting Window by Last Frost (Northern Hemisphere)",
+      "caption": "Spring Soil Refresh: What to Replace by Crop",
       "headers": [
-        "USDA Zone",
-        "Avg. Last Frost",
-        "Start Tomatoes/Peppers Indoors",
-        "Direct Sow Hardy Greens"
+        "Last Year's Crop",
+        "Soil Action",
+        "Refresh With"
       ],
       "rows": [
         [
-          "Zone 4–5",
-          "Mid to Late May",
-          "Late March – Early April",
-          "Late April"
+          "Tomatoes / peppers",
+          "Replace most soil",
+          "Fresh mix plus compost"
         ],
         [
-          "Zone 6–7",
-          "Mid to Late April",
-          "Early to Mid March",
-          "Late March"
+          "Leafy greens",
+          "Top up only",
+          "2 in compost layer"
         ],
         [
-          "Zone 8–9",
-          "February – March",
-          "January – Early February",
-          "February"
+          "Herbs, perennial",
+          "Repot if root-bound",
+          "Fresh mix, bigger pot"
+        ],
+        [
+          "Beans / peas",
+          "Reuse, roots add nitrogen",
+          "Compost and perlite"
+        ],
+        [
+          "Any diseased plant",
+          "Discard soil, scrub pot",
+          "All fresh mix"
         ]
       ],
-      "footnote": "General planning ranges based on standard USDA hardiness zone averages; always check your local 10-day forecast."
+      "footnote": "Old mix goes in garden beds or compost, not back into pots for the same crop family."
     },
     "faqs": [
       {

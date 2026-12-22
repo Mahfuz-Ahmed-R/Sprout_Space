@@ -190,48 +190,53 @@ export default async function ArticlePage({ params }: Props) {
           </nav>
         )}
 
-        {post.sections.map((sec, idx) => {
-          const breakPost =
-            idx === 1 ? related[0] : idx === 3 ? related[1] : undefined;
-          return (
-            <div key={idx}>
-              <section id={`sec-${idx}`} className="article-section">
-                <h2>{sec.heading}</h2>
-                {sec.paragraphs.map((p, pIdx) => (
-                  <p key={pIdx}>{p}</p>
-                ))}
-                {sec.bullets && sec.bullets.length > 0 && (
-                  <ul>
-                    {sec.bullets.map((b, bIdx) => (
-                      <li key={bIdx}>{b}</li>
-                    ))}
-                  </ul>
-                )}
-              </section>
-              {breakPost && (
-                <figure className="article-break">
-                  <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                    <Image
-                      src={breakPost.image}
-                      alt={breakPost.imageAlt}
-                      width={1200}
-                      height={800}
-                      className="zoom-img"
-                    />
-                  </Link>
-                  <figcaption>
-                    Editorial cover from our related guide,{" "}
-                    <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                      {breakPost.title}
-                    </Link>{" "}
-                    — illustration, not a photo of our own garden or results. Tap to read that
-                    guide next.
-                  </figcaption>
-                </figure>
+        {post.sections.map((sec, idx) => (
+          <div key={idx}>
+            <section id={`sec-${idx}`} className="article-section">
+              <h2>{sec.heading}</h2>
+              {sec.paragraphs.map((p, pIdx) => (
+                <p key={pIdx}>{p}</p>
+              ))}
+              {sec.bullets && sec.bullets.length > 0 && (
+                <ul>
+                  {sec.bullets.map((b, bIdx) => (
+                    <li key={bIdx}>{b}</li>
+                  ))}
+                </ul>
               )}
-            </div>
-          );
-        })}
+            </section>
+            {idx === 1 && (
+              <figure className="article-break">
+                <Image
+                  src={`/images/${post.slug}-middle.webp`}
+                  alt={`${post.title} — detail view`}
+                  width={1200}
+                  height={800}
+                  className="zoom-img"
+                />
+                <figcaption>
+                  Detail from this guide&apos;s editorial cover image — illustration, not a photo
+                  of our own garden or a harvest result.
+                </figcaption>
+              </figure>
+            )}
+            {idx === post.sections.length - 1 && (
+              <figure className="article-break">
+                <Image
+                  src={`/images/${post.slug}-end.webp`}
+                  alt={`${post.title} — photo collage with related ${post.category} guides`}
+                  width={1200}
+                  height={800}
+                  className="zoom-img"
+                />
+                <figcaption>
+                  Collage of this guide&apos;s editorial cover with related {post.category}{" "}
+                  covers — illustrations, not photos of our own garden or results.
+                </figcaption>
+              </figure>
+            )}
+          </div>
+        ))}
 
         {post.faqs.length > 0 && (
           <section className="tool-box" id="faq">
