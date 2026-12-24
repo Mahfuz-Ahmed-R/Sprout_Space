@@ -1,4 +1,4 @@
-# Sprout Space
+﻿# Sprout Space
 
 > Container gardening tips, balcony layouts, and seed-starting calendars by zone.
 
@@ -25,3 +25,8 @@ Sprout Space shares beginner-friendly container, windowsill, and balcony gardeni
 - DIY Self-Watering Planter Basics: /blog/diy-self-watering-planter-basics
 - Beginner Seed-Starting Supply Checklist: /blog/beginner-seed-starting-supply-checklist
 - Spring Balcony Cleanup & Soil Refresh Checklist: /blog/spring-balcony-cleanup-soil-refresh-checklist
+
+## Sitemap & Feed
+- [XML Sitemap](https://sprout-space.pages.dev/sitemap.xml)
+- [RSS Feed](https://sprout-space.pages.dev/feed.xml)
+

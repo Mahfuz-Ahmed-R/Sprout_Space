@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts, getPostsByCategorySlug } from "@/lib/posts";
 import { websiteJsonLd } from "@/lib/ld";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { CountUp, HeroSlideshow, type SlideItem } from "@/components/MotionPrimitives";
 
 const COLLAGE_SLUGS = [
   "apartment-balcony-vegetable-garden-layout",
@@ -50,16 +51,18 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero-grid">
             <div>
-              <p className="kicker">From the balcony · {posts.length} small-space guides</p>
-              <h1>
+              <p className="kicker fade-up" style={{ animationDelay: "0.05s" }}>
+                From the balcony · <CountUp target={posts.length} /> small-space guides
+              </p>
+              <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>
                 Grow food in <em>tiny spaces,</em> beautifully.
               </h1>
-              <p className="lede hero-lede">
+              <p className="lede hero-lede fade-up" style={{ animationDelay: "0.2s" }}>
                 Balcony layouts, windowsill herbs, milk-jug winter sowing and seed calendars by
                 zone — with real pot sizes, soil mixes, light hours and watering amounts in every
                 guide.
               </p>
-              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row">
+              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row fade-up" style={{ animationDelay: "0.28s" }}>
                 <input
                   type="search"
                   name="q"
@@ -68,18 +71,18 @@ export default function HomePage() {
                 />
                 <button type="submit" className="btn-primary">Search</button>
               </form>
-              <dl className="hero-stats" aria-label="Sprout Space at a glance">
+              <dl className="hero-stats fade-up" style={{ animationDelay: "0.34s" }} aria-label="Sprout Space at a glance">
                 <div>
                   <dt>Guides</dt>
-                  <dd>{posts.length}</dd>
+                  <dd><CountUp target={posts.length} /></dd>
                 </div>
                 <div>
                   <dt>Categories</dt>
-                  <dd>{SITE_CONFIG.categories.length}</dd>
+                  <dd><CountUp target={SITE_CONFIG.categories.length} /></dd>
                 </div>
                 <div>
                   <dt>Checklists</dt>
-                  <dd>{checklistCount}</dd>
+                  <dd><CountUp target={checklistCount} /></dd>
                 </div>
                 <div>
                   <dt>Zones covered</dt>
@@ -88,25 +91,15 @@ export default function HomePage() {
               </dl>
             </div>
 
-            <div className="hero-collage" aria-label="Garden guide covers">
-              {collage.map((post, i) => (
-                <Link
-                  key={post.slug}
-                  href={`/${SITE_CONFIG.postRoute}/${post.slug}`}
-                  className={`collage-tile collage-tile-${i + 1}`}
-                >
-                  <Image
-                    src={post.image}
-                    alt={post.imageAlt}
-                    width={800}
-                    height={1000}
-                    priority={i === 0}
-                    className="zoom-img"
-                  />
-                  <span>{post.title}</span>
-                </Link>
-              ))}
-            </div>
+            <HeroSlideshow
+              slides={(collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+                src: post.image,
+                alt: post.imageAlt,
+                caption: `${post.title} · ${post.readTime}`,
+                href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+              }))}
+              ariaLabel="Garden guide covers"
+            />
           </div>
 
           {heroPost && (
@@ -143,6 +136,13 @@ export default function HomePage() {
           )}
         </div>
       </section>
+
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          <span>{posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  "}</span>
+          <span>{posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  "}</span>
+        </div>
+      </div>
 
       <section className="section">
         <div className="wrap">
